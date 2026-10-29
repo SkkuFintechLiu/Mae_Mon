@@ -1,0 +1,13 @@
+{
+  "objective": "从指定原始材料提炼候选认知，说明证据、适用条件和失效情形；不生成正式交易信号。",
+  "sources": [
+    {
+      "id": "example-source",
+      "content": "这是输入格式示例，不是事实资料；真实运行前请替换为已授权读取的原文摘录。",
+      "url": "",
+      "as_of": "",
+      "branch": "common",
+      "frozen": true
+    }
+  ]
+}

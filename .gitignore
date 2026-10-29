@@ -1,0 +1,36 @@
+# Local market data, historical results and private agent memory are not source code.
+/data/
+/runs/
+/.memsearch/
+/.openviking/
+/.marketlab/
+
+# Credentials, machine-local settings and sensitive exports.
+.env
+.env.*
+!.env.example
+*.env
+!*.env.example
+*credentials*
+*secret*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Database, output and development artifacts.
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.log
+*.log.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.DS_Store
