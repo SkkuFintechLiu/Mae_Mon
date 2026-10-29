@@ -6,6 +6,7 @@
 /.marketlab/
 
 # Credentials, machine-local settings and sensitive exports.
+/config/storage.json
 .env
 .env.*
 !.env.example

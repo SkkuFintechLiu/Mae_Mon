@@ -8,6 +8,10 @@ Python 3.10+，标准库实现，无需安装下载仓库脚本。已接入ETF�
 
 后续已修复上期所“合计”行解析，并在用户确认个人非商业用途后仅将2018-10-24补入独立目录；原242个快照不改、日历仍未认证、权限不升级。修复、单日清单与许可边界见[上期所解析修复报告](<runs/SHFE_PARSER_REPAIR_20261020.md>)。
 
+## 私有仓库快照与本机配置
+
+私有仓库仅保存筛选后的代码、测试与文档，不含行情、研究数据库、原始授权、完整配置或历史回执；不是完整可恢复备份。新克隆可运行 `python3 -B -m marketlab.init_local_storage` 创建仅供本机使用的路径配置；已有配置时拒绝覆盖。该命令不创建持久库、不恢复历史、不授予数据或回测权限，依赖原账本的入口仍会安全拒绝运行。新克隆的配置由 `.gitignore` 忽略；已经被 Git 跟踪的配置不受忽略规则保护，提交前仍需核对。合成测试可运行 `python3 -B -m pytest -q tests/test_init_local_storage.py tests/test_github_strategy_learning.py tests/test_synthetic_sma_research.py tests/test_synthetic_temporal_research.py tests/test_synthetic_zscore_research.py`。
+
 ## 当前执行入口与规则
 
 - 20/10/20仅是冻结比较基线，不是全系统唯一研究方向。累计558个真实开发单元：V4 432、机制试验72、退出机制36、独立批准的均值回归18。均值回归通过自身冻结门槛，仅为DEVELOPMENT_SUPPORT，不是独立验证赢家，也未获准替换基准。V4邻域研究降为低优先级，不据此否定所有趋势机制。2018只做暖机、2019–2021仅开发；2022排除、2023仅历史诊断、2024–2025已揭盲且禁止新选择。原计划、结果和授权不改，[优化策略](<config/optimization_policy.json>)绑定的两假设36/36已耗尽，不自动扩充或重置。
