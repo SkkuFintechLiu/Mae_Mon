@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全能的野人哥 · 视频观点整理</title>
+<style>
+:root{
+  --bg:#f5f7fa; --card:#ffffff; --ink:#1c2331; --ink2:#3c475c; --muted:#6b7689;
+  --line:#e2e7f0; --accent:#24558f; --accent-soft:#eaf2fb;
+  --A:#0f7b52; --A-bg:#e6f5ee; --B:#1c6fb8; --B-bg:#e8f2fc;
+  --C:#9c6710; --C-bg:#fbf1dd; --D:#5f6b7c; --D-bg:#eef1f5;
+  --X:#b32732; --X-bg:#fdeaec;
+  --shadow:0 1px 2px rgba(22,35,60,.04),0 6px 18px rgba(22,35,60,.05);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",-apple-system,sans-serif;
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px 80px}
+header.hero{background:linear-gradient(160deg,#eaf1fa 0%,#f5f7fa 70%);border-bottom:1px solid var(--line);
+  padding:44px 0 30px;margin-bottom:26px}
+.hero h1{font-size:30px;line-height:1.25;margin:0 0 10px;letter-spacing:-.5px}
+.hero .sub{color:var(--muted);font-size:13px;margin-bottom:22px}
+.verdict{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:16px 20px;margin-bottom:12px;box-shadow:var(--shadow)}
+.verdict b{color:var(--accent)}
+.verdict p{margin:4px 0;font-size:14px;color:var(--ink2)}
+.warn{background:var(--X-bg);border:1px solid #f4c9cd;border-left:4px solid var(--X);
+  border-radius:10px;padding:14px 20px;color:#7d1f27;font-size:13.5px}
+nav{position:sticky;top:0;z-index:20;background:rgba(245,247,250,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:26px}
+nav .wrap{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding-bottom:0}
+nav a{color:var(--ink2);text-decoration:none;font-size:13px;padding:5px 10px;border-radius:6px;white-space:nowrap}
+nav a:hover{background:var(--accent-soft);color:var(--accent)}
+.nav-sep{width:1px;height:18px;background:var(--line);margin:0 4px}
+h2{font-size:21px;margin:38px 0 6px;padding-top:8px;letter-spacing:-.3px}
+h2 .num{color:var(--accent);font-size:14px;font-weight:600;margin-right:8px}
+.lead{color:var(--muted);font-size:13.5px;margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;
+  margin-bottom:14px;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.3px;background:#fafbfd}
+tr:last-child td{border-bottom:none}
+.lv{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.lv-A{color:var(--A);background:var(--A-bg)} .lv-B{color:var(--B);background:var(--B-bg)}
+.lv-C{color:var(--C);background:var(--C-bg)} .lv-D{color:var(--D);background:var(--D-bg)}
+.lv-X{color:var(--X);background:var(--X-bg)}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:20px;
+  padding:6px 13px;font-size:12.5px;cursor:pointer;user-select:none;transition:.15s}
+.chip:hover{border-color:#b9c9de}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+#q{flex:1;min-width:180px;border:1px solid var(--line);border-radius:20px;padding:7px 14px;
+  font-size:13px;outline:none;background:var(--card);color:var(--ink)}
+#q:focus{border-color:var(--accent)}
+.topic-title{font-size:15px;font-weight:700;color:var(--accent);margin:26px 0 10px;
+  display:flex;align-items:center;gap:8px}
+.topic-title:before{content:"";width:4px;height:15px;background:var(--accent);border-radius:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.pt{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:15px 17px;
+  box-shadow:var(--shadow);cursor:pointer;transition:.15s;position:relative}
+.pt:hover{border-color:#b9c9de;transform:translateY(-1px)}
+.pt .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:7px}
+.pt h3{font-size:14.5px;margin:0;line-height:1.45}
+.pt .body{font-size:13.3px;color:var(--ink2);margin:0}
+.pt .meta{font-size:11.5px;color:var(--muted);margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}
+.pt .more{display:none;margin-top:10px;padding:10px 12px;background:#fafbfd;border-radius:7px;
+  font-size:12.5px;color:var(--ink2);border-left:2px solid var(--accent)}
+.pt.open .more{display:block}
+.pt .toggle{font-size:11px;color:var(--accent);margin-left:5px}
+.tl{position:relative;padding-left:26px;margin-top:8px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;margin-bottom:18px}
+.tl-item:before{content:"";position:absolute;left:-23px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:var(--card);border:2px solid var(--accent)}
+.tl-item .date{font-size:12px;color:var(--accent);font-weight:700}
+.tl-item .txt{font-size:13.5px;color:var(--ink2)}
+.diff td:first-child{font-weight:600;color:var(--ink);width:20%}
+.diff .yes{color:var(--A);font-weight:600} .diff .no{color:var(--X);font-weight:600}
+ul.clean{margin:8px 0 0;padding-left:18px;color:var(--ink2);font-size:13.5px}
+ul.clean li{margin-bottom:7px}
+.src-id{font-size:11px;color:var(--accent);background:var(--accent-soft);padding:1px 6px;border-radius:4px;
+  margin-right:4px;white-space:nowrap}
+footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+a.src{color:var(--accent);text-decoration:none;word-break:break-all}
+a.src:hover{text-decoration:underline}
+.kbd{font-size:11px;background:#eef1f5;border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--muted)}
+@media(max-width:640px){.hero h1{font-size:24px}.grid{grid-template-columns:1fr}.wrap{padding:0 14px 60px}
+  table{font-size:12px}th,td{padding:7px 6px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<div class="wrap">
+  <h1>全能的野人哥 · 视频观点整理</h1>
+  <div class="sub">整理时间 2026-11-18 ｜ 素材来自公开转载、本人 forum 原帖、直播口述转录、课程目录 — 非视频逐字稿</div>
+
+  <div class="verdict">
+    <p><b>一句话结论：</b>他真正值钱的是「情绪周期 + 身位 + 仓位」这套定性框架，不是那些私有量化术语。核心术语（9010 流畅值、周期测压值、ACB、三板斧）没有公开可复核的算法定义，本人明确说是"饭碗、没全盘端出"——<b>无法独立验证，也无法回测</b>。</p>
+    <p><b>三条跨源一致的主张：</b>① 慢就是快，保住本金第一；② 退潮期空仓是本事，不是没水平；③ 买在分歧转一致，卖在一致转分歧。</p>
+    <p><b>三条必须先知道的边界：</b>① 无权威实盘大赛成绩，战绩不可核验；② 体系在商业化（金粉积分/加油券/催播票/打赏，"不贡献数据不优先解答"）；③ 术语和战法在持续扩容，早期"不做T"与 2026 年"开店模式正T反T"直接冲突。</p>
+  </div>
+  <div class="warn">
+    <b>用途声明：</b>这是观点整理，不是投资建议。野人哥自己的原帖反复写"不构成任何投资建议、模拟推演"。文中所有个股仅为原资料中的示例，不构成推荐。请对照自己的系统取用，不要照搬。
+  </div>
+</div>
+</header>
+
+<nav>
+<div class="wrap">
+  <a href="#s0">怎么读</a><a href="#s1">一页速览</a><a href="#s2">观点库</a>
+  <a href="#s3">演化时间线</a><a href="#s4">矛盾与疑点</a><a href="#s5">可证伪性</a>
+  <a href="#s6">来源</a>
+</div>
+</nav>
+
+<div class="wrap">
+
+<h2 id="s0"><span class="num">00</span>怎么读这份整理</h2>
+<p class="lead">每条观点都带证据等级。等级看的是"这话离本人有多近"，不是"听起来对不对"。</p>
+<div class="card">
+<table>
+<tr><th style="width:70px">等级</th><th style="width:180px">含义</th><th>具体来源</th><th style="width:130px">能用来做什么</th></tr>
+<tr><td><span class="lv lv-A">A 本人一手</span></td><td>野人哥署名原帖 / 回答</td><td>淘股吧原创长文（龙空龙、赛马机制、战法定义、炸板处理、多空比）</td><td>可当"他确实这么说"</td></tr>
+<tr><td><span class="lv lv-B">B 准原话</span></td><td>直播口述被媒体转录</td><td>新浪财经两篇盘中/盘后口述整理（原话味很重，"野哥今天…""教你们一句话"）</td><td>可当口语化原话参考</td></tr>
+<tr><td><span class="lv lv-C">C 二手整理</span></td><td>他人系统归纳</td><td>公众号 22 条笔记、头条履历梳理、波段框架博客、第18次连线归纳、低吸清单、财富号转载</td><td>看框架，别当原话</td></tr>
+<tr><td><span class="lv lv-D">D 目录级</span></td><td>课程/连线标题</td><td>27 次连线目录、资源站书名号列表</td><td>只能证明"讲过这个主题"</td></tr>
+<tr><td><span class="lv lv-X">X 存疑</span></td><td>冲突或不可信</td><td>AI 复刻角色的"采访录"、互相打架的转述、无实盘支撑的战绩宣传</td><td>只作反面证据</td></tr>
+</table>
+</div>
+<div class="card" style="border-left:4px solid var(--X)">
+<b>已剔除的一条"高含金量"假源：</b>微信《野哥体系全解·大道哥采访录》看起来把体系讲得最透（五大战法闭环、四类纠错、442…），但原文开头自述是<span class="kbd">基于公开资料生成的复刻专家，非本人</span>——它是 AI 角色扮演。仅在与 A/B 级来源一致时作旁证，单条结论一律不采信。文末还提到"收费群存疑"，这条本身值得记下。
+</div>
+
+<h2 id="s1"><span class="num">01</span>一页速览：他的体系长什么样</h2>
+<p class="lead">按"先判环境 → 再选标的 → 再找买点 → 再用仓位兜底"的顺序拆。这也是他反复强调的顺序。</p>
+<div class="card">
+<table>
+<tr><th style="width:110px">层</th><th>核心内容</th><th style="width:120px">证据</th></tr>
+<tr><td><b>① 择时</b></td><td>情绪周期分复苏 / 高潮 / 退潮 / 冰点。复苏高潮做形态达标票，退潮减仓少出手，冰点空仓。散户最大优势是能随时空仓。<span class="src-id">S8</span></td><td><span class="lv lv-C">C</span></td></tr>
+<tr><td><b>② 选股</b></td><td>看"身位"＝地位（龙头/中军）+ 排位（连板高度、涨停顺序）+ 辨识度（资金认不认、有无带动性）。只做龙头和有辨识度的中军，不碰杂毛。<span class="src-id">S1</span><span class="src-id">S11</span></td><td><span class="lv lv-C">C</span></td></tr>
+<tr><td><b>③ 战法</b></td><td>六大战法：龙空龙（主线龙头连板/弱转强）、分支极限拉扯、双破尾盘、形态首板、地天板、时间周期尾盘。另有"五大战法闭环"版本，把地量地价分时四循环列为最弱一环。<span class="src-id">S2</span><span class="src-id">S4</span><span class="src-id">S15</span><span class="src-id">S18</span></td><td><span class="lv lv-A">A</span></td></tr>
+<tr><td><b>④ 买点</b></td><td>低位 N 字回踩、箱体突破后首个涨停确认、竞价弱转强、震仓（红肥绿瘦）、断板反包、10 点不见。<span class="src-id">S1</span><span class="src-id">S5</span><span class="src-id">S8</span></td><td><span class="lv lv-A">A</span> <span class="lv lv-C">C</span></td></tr>
+<tr><td><b>⑤ 仓位</b></td><td>442 体系：40% 固收底仓 + 40% 短线 + 20% 期权义务仓（无基础就转回固收）。另有更保守口径：机会模糊 2–3 成试错、四项共振 5–7 成、退潮直接空仓。<span class="src-id">S2</span><span class="src-id">S8</span></td><td><span class="lv lv-A">A</span> <span class="lv lv-C">C</span></td></tr>
+<tr><td><b>⑥ 心法</b></td><td>慢就是快、保住本金第一、交易唯有自渡；止损不是失败，死扛才是深渊；看懂了才做，看不懂就空仓。<span class="src-id">S6</span><span class="src-id">S7</span><span class="src-id">S1</span></td><td><span class="lv lv-B">B</span> <span class="lv lv-C">C</span></td></tr>
+</table>
+</div>
+
+<h2 id="s2"><span class="num">02</span>观点库</h2>
+<p class="lead">点卡片展开原文摘录与来源。用筛选按钮按证据等级过滤。</p>
+<div class="toolbar">
+  <button class="chip on" data-f="all">全部</button>
+  <button class="chip" data-f="A">A 本人一手</button>
+  <button class="chip" data-f="B">B 准原话</button>
+  <button class="chip" data-f="C">C 二手整理</button>
+  <button class="chip" data-f="D">D 目录级</button>
+  <button class="chip" data-f="X">X 存疑</button>
+  <input id="q" placeholder="搜索关键词，如 弱转强 / 空仓 / 442">
+</div>
+<div id="pts"></div>
+
+<h2 id="s3"><span class="num">03</span>体系演化时间线</h2>
+<p class="lead">这套说法不是一次成型的。看清改动，才知道哪些是应对市场变化的进化，哪些是话术叠加。</p>
+<div class="card"><div class="tl">
+<div class="tl-item"><div class="date">2015 → 2019 ｜ 入市与试错</div><div class="txt">按头条梳理：2015 年入市，初期高位打板、题材接力、频繁亏损；2016–2019 退出短线圈研究量价与情绪。<b>注意：这与他自称"沉淀三十年"矛盾</b>（2026 年时从 2015 算只有 11 年）。<span class="src-id">S8</span><span class="lv lv-X">X</span></div></div>
+<div class="tl-item"><div class="date">2020 → 2021 ｜ 模式定型</div><div class="txt">转向板块中军、题材波段、断板反包，配仓位划分与止盈止损。<span class="src-id">S8</span><span class="lv lv-C">C</span></div></div>
+<div class="tl-item"><div class="date">2022 → 2024 ｜ 上平台与适配</div><div class="txt">入驻短视频，与大胡子闲闲连麦；因量化和题材轮动加快，把单日反包改为"断板后延后两三日"。<span class="src-id">S8</span><span class="lv lv-C">C</span></div></div>
+<div class="tl-item"><div class="date">2025-06 → 2025-10 ｜ 27 次连麦集中输出</div><div class="txt">从"对短线的看法"讲到"交易哲学、境界、策略与实战"，第 18 次专讲"卖在人声鼎沸、买在无人问津"，第 22 次答网友问（量能、确定性、周期、庄股…）。这批内容是后来所有二手整理的母本。<span class="src-id">S14</span><span class="lv lv-D">D</span></div></div>
+<div class="tl-item"><div class="date">2026-01 ｜ 承认亏损 + 龙营第一课</div><div class="txt">原帖写"两个账户合计亏了 8 万，今天终于割掉海格通信"，并说"以后尽量少研究游资榜"。同期开"龙营/虎营"，提出炸板次日的"10 点不见"策略。<span class="src-id">S5</span><span class="lv lv-A">A</span></div></div>
+<div class="tl-item"><div class="date">2026-08 → 09 ｜ 术语体系爆发</div><div class="txt">开始密集使用 ACB、C=4/C=8、9010 流畅值、周期测压值、多空比 60/40 等，并把"地量地价分时四循环"标为暂停；同期"转载全能的野人"里出现中军/补涨龙/穿越龙的口诀化定义。<span class="src-id">S12</span><span class="src-id">S15</span><span class="src-id">S17</span><span class="lv lv-A">A</span></div></div>
+<div class="tl-item"><div class="date">2026-11 ｜ 六大战法 + 442 + 赛马机制定型</div><div class="txt">原帖固定话术："沉淀三十年的情绪量化交易系统"，六大战法、442 仓位、盘中赛马（3–8 只入池，看谁先走出最小阻力线），并新增"开店模式"做正 T / 反 T。<span class="src-id">S2</span><span class="src-id">S3</span><span class="src-id">S16</span><span class="lv lv-A">A</span></div></div>
+</div></div>
+
+<h2 id="s4"><span class="num">04</span>矛盾与疑点（这部分最重要）</h2>
+<p class="lead">无脑复读观点没有价值。真正要带走的，是这些互相打架的地方。</p>
+<div class="card"><table class="diff">
+<tr><th>议题</th><th>说法 A</th><th>说法 B</th><th>判断</th></tr>
+<tr><td>做不做 T</td><td>2026-05 整理稿第 2 条：<span class="no">"干净交易，不做 T；做 T 本质是猜，只能当解套工具"</span><span class="src-id">S1</span></td><td>2026-11 本人原帖：<span class="yes">"开店模式，三板斧搭配个股重心…作为正 T、反 T 操作的底层原理"</span><span class="src-id">S2</span><span class="src-id">S16</span></td><td><b>直接冲突。</b>要么体系演化了，要么"不做 T"只是对散户的话术。不能两套都当铁律。</td></tr>
+<tr><td>"买在人声鼎沸"方向</td><td>课程目录第 18 次：<span class="no">"卖在人声鼎沸、买在无人问津"</span><span class="src-id">S14</span></td><td>连线归纳标题：<span class="yes">"买在人声鼎沸处，卖在无人问津时"</span>，正文定义为"人声鼎沸处赚共识溢价、分歧转一致买入"<span class="src-id">S10</span></td><td><b>方向相反。</b>S10 是二手作者转述，标题疑似笔误或理解偏差。这正好说明二手整理的失真风险。</td></tr>
+<tr><td>仓位口径</td><td>C 级 22 条："60% 胜率上两层，90% 可满仓"<span class="src-id">S1</span></td><td>A 级 442：40% 固收 + 40% 短线 + 20% 期权；C 级：机会模糊只 2–3 成<span class="src-id">S2</span><span class="src-id">S8</span></td><td>三套并存。保守版（442/2–3 成）与激进版（90% 满仓）不可能同时是"铁律"。</td></tr>
+<tr><td>从业年限</td><td>自称"沉淀三十年""20 多年的体系"<span class="src-id">S2</span><span class="src-id">S5</span></td><td>履历梳理：2015 年入市，到 2026 年约 11 年<span class="src-id">S8</span></td><td>差了近 20 年。履历也是二手，但"三十年"缺少任何可核验证据。当营销话术处理。</td></tr>
+<tr><td>实盘战绩</td><td>课程标题"1 年 3 倍实战经验"（大道至简，谨防被割韭菜）<span class="src-id">S14</span>；今日头条晒单帖出现"野人哥大赚 9.96%"<span class="src-id">S19</span></td><td>第三方核查："没有查到公认、权威公开的头部实盘大赛名次"；本人原帖承认两账户合计亏 8 万；大量复盘标注"模拟实盘"<span class="src-id">S11</span><span class="src-id">S5</span><span class="src-id">S2</span></td><td><b>战绩不可核验。</b>晒单是自媒体展示，不是统一监管的净值曲线。学思路可以，别为"战绩"付费。</td></tr>
+<tr><td>量化到底是什么</td><td>名字叫"情绪量化交易系统""9010 情绪值""周期测压值"<span class="src-id">S2</span><span class="src-id">S5</span></td><td>实际内容是"多空力量对比的盘口感知"，本人用"往湖里扔石头看波纹"做比喻，参数是主观星级和"看不清就标缺"<span class="src-id">S17</span><span class="src-id">S18</span></td><td><b>不是程序化量化。</b>没有代码、没有可复算公式。跟"回测/因子/IC"完全不是一回事。</td></tr>
+<tr><td>免费分享 vs 商业导流</td><td>"愿意分享，赠人玫瑰""盘面复盘交流不构成投资建议"<span class="src-id">S2</span></td><td>同帖要求点赞/评论/加油券/催播票/打赏，满 25000 积分升金粉；"完全没有数据贡献的朋友，后续我不会优先解答问题"；龙营虎营报名<span class="src-id">S2</span><span class="src-id">S5</span></td><td>两套表述并存。分享是真的，导流也是真的。看到"免费体系"时要计入这层激励。</td></tr>
+</table></div>
+
+<h2 id="s5"><span class="num">05</span>可证伪性检查</h2>
+<p class="lead">用我们项目自己的标准过一遍：判据能不能判定、能不能回测、有没有前视偏差防护。</p>
+<div class="card">
+<ul class="clean">
+<li><b>可判定性：不合格。</b>"红肥绿瘦""最小阻力线""流畅高频""空头释放干净"都是主观描述，不同人看同一张图会得出不同结论。对比 Brooks 七字段输出契约（含 p 值与失效条件），这套体系没有可机械校验的输出。</li>
+<li><b>可回测性：不合格。</b>9010 多空比、周期测压值、ACB 的 C 点、C=4/C=8 的时间窗口——全都没有公开数值定义。本人明说完整版是饭碗，没端出来（S18 复刻角色语，与"未解锁赛马预选标的"的原帖行为一致 <span class="src-id">S2</span>）。缺参数就无法复现，更别说防前视。</li>
+<li><b>战绩可核验性：不合格。</b>无第三方审计净值、无权威赛事名次、晒单可选择性展示；本人承认过两账户亏 8 万。<b>不能把"讲得有道理"等同于"方法有效"。</b></li>
+<li><b>可取用的部分：定性框架。</b>情绪周期的"退潮减仓/冰点空仓"、身位概念（龙头/中军/后排）、"买在分歧转一致"、442 的回撤优先思想——这些是交易常识的清晰表达，可以作为定性检查清单，帮助避免追高和乱做 T。</li>
+<li><b>明确不要照搬的：</b>具体买点数值（跌破 20 日线 3%、冲高 7–12% 止盈、1–2 成试错等）来自二手整理，没有统计支撑；"7 板才有高切低""补涨龙最多 6 板"是经验规律，市场规则一变就失效。</li>
+<li><b>如果真要验证：</b>把"退潮期空仓 vs 一直满仓""只做有身位标的 vs 随机选股"做成两组可回测对照，用我们的数据层和成本口径跑，别用他的口头案例。案例都是事后挑的，天然带幸存者偏差。</li>
+</ul>
+</div>
+
+<h2 id="s6"><span class="num">06</span>来源清单与抓取说明</h2>
+<div class="card">
+<p style="font-size:13.5px;color:var(--ink2);margin-top:0">
+<b>为什么不是逐字稿：</b>yt-dlp 已安装（2026.08.19），但抖音视频返回 <span class="kbd">Fresh cookies needed</span>（需登录态），B 站空间返回 <span class="kbd">412 blocked</span>。
+工作区无本地音视频文件。按你选的"公开资料整理"路线，以下是实际能拿到的素材。<b>课程 PDF/MP3 目录只见于资源站售卖页，内容未获取</b>。</p>
+<table>
+<tr><th style="width:44px">编号</th><th>来源</th><th style="width:110px">日期</th><th style="width:78px">等级</th></tr>
+<tr><td>S1</td><td>公众号「观澜弄潮」《全能的野人：交易实战笔记全解》22 条 — <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzI3NTQ1MzM3OA==&mid=2247483897&idx=1&sn=de1588d0a4eface9ba806aeb67c9423d">链接</a></td><td>2026-05-19</td><td><span class="lv lv-C">C</span></td></tr>
+<tr><td>S2</td><td>淘股吧 野人哥原创《情绪量化战法，多模式案例分享，跨年龙观察窗口》 — <a class="src" href="https://www.tgb.cn/a/2wK5gNZenNe">链接</a></td><td>2026-11-15</td><td><span class="lv lv-A">A</span></td></tr>
+<tr><td>S3</td><td>淘股吧 野人哥原创《量化体系｜标的赛马筛选机制》 — <a class="src" href="https://tgb.cn/a/2wsdQuz91U8">链接</a></td><td>2026-11-04</td><td><span class="lv lv-A">A</span></td></tr>
+<tr><td>S4</td><td>淘股吧 野人哥原创《冰点下的情绪量化，六模式赛马复盘》 — <a class="src" href="https://www.tgb.cn/a/1ykGmJQPf5m-1">链接</a></td><td>2026-11-16</td><td><span class="lv lv-A">A</span></td></tr>
+<tr><td>S5</td><td>淘股吧 野人哥原创《连板断板，何为修复（龙营第一课）》 — <a class="src" href="https://m.tgb.cn/a/2oK8812gfuM">链接</a></td><td>2026-01-20</td><td><span class="lv lv-A">A</span></td></tr>
+<tr><td>S6</td><td>新浪财经《大盘缩量震荡，野哥减掉融资包袱：短线别追总龙，只看不做》 — <a class="src" href="https://www.sina.cn/news/detail/5363374609400505.html">链接</a></td><td>2026</td><td><span class="lv lv-B">B</span></td></tr>
+<tr><td>S7</td><td>新浪财经《粉丝从求卖点到喊救我，野哥：高手卖出龙头，利润装进口袋》 — <a class="src" href="https://www.sina.cn/news/detail/5364461852690832.html">链接</a></td><td>2026</td><td><span class="lv lv-B">B</span></td></tr>
+<tr><td>S8</td><td>今日头条 林虑山风《野人哥成长履历与整套交易体系梳理》 — <a class="src" href="https://www.toutiao.com/a7673127476780122647">链接</a></td><td>2026-08-12</td><td><span class="lv lv-C">C</span></td></tr>
+<tr><td>S9</td><td>平凡之路博客《大 A 渡劫史："野人哥"波段交易框架》 — <a class="src" href="https://blog.sinovale.com/?p=6535">链接</a></td><td>2026-02-27</td><td><span class="lv lv-C">C</span></td></tr>
+<tr><td>S10</td><td>淘股吧 凡人心888《第 18 次连线：逆向交易逻辑归纳》 — <a class="src" href="https://m.tgb.cn/a/2lNaKSdeQGl">链接</a></td><td>2025-10-02</td><td><span class="lv lv-C">C</span></td></tr>
+<tr><td>S11</td><td>淘股吧《野人哥的方法没问题》（含 5 类低吸清单 + 战绩质疑） — <a class="src" href="https://m.tgb.cn/a/2wGxR2lTxUP">链接</a></td><td>2026</td><td><span class="lv lv-C">C</span></td></tr>
+<tr><td>S12</td><td>东财财富号《转载全能的野人》（中军/补涨龙/穿越龙） — <a class="src" href="https://caifuhao.eastmoney.com/news/20260909231044334222930">链接</a></td><td>2026-09-09</td><td><span class="lv lv-C">C</span></td></tr>
+<tr><td>S13</td><td>免费发布网《12 位博主吵起来了》中"全能的野人"段 — <a class="src" href="https://www.mffb.com.cn/news/show-677368.html">链接</a></td><td>2026-08-26</td><td><span class="lv lv-C">C</span></td></tr>
+<tr><td>S14</td><td>梦想课堂 / 拾壹资源网 / 公众号 课程目录（27 次连线、视频/音频/PDF 清单） — <a class="src" href="https://www.520mx.com/141613.html">链接</a></td><td>2025-06~10</td><td><span class="lv lv-D">D</span></td></tr>
+<tr><td>S15</td><td>淘股吧 野人哥原创《板块分化洗牌，短线信心来自形态首板》（五大战法定义原文） — <a class="src" href="https://m.tgb.cn/a/2vQt0RRLZzn">链接</a></td><td>2026-10-13</td><td><span class="lv lv-A">A</span></td></tr>
+<tr><td>S16</td><td>淘股吧 野人哥原创《超短的重生哲学：意气一时，量化一世》 — <a class="src" href="https://tgb.cn/a/2wyzvcXFdA1">链接</a></td><td>2026-11-09</td><td><span class="lv lv-A">A</span></td></tr>
+<tr><td>S17</td><td>淘股吧 野人哥原帖回复《最小阻力线视角，盘面轮动与电力标的观察》 — <a class="src" href="https://m.tgb.cn/a/2vfSY58iNGi">链接</a></td><td>2026-09-22</td><td><span class="lv lv-A">A</span></td></tr>
+<tr><td>S18</td><td>公众号《野哥体系全解·大道哥采访录》— <b>AI 复刻角色，非本人</b> — <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzI1NDQyMTg1OA==&mid=2247486956&idx=1&sn=3dabf7666ffdacc0d6b6fb067d44113f">链接</a></td><td>2026-11</td><td><span class="lv lv-X">X</span></td></tr>
+<tr><td>S19</td><td>今日头条晒单帖（自媒体展示，非净值曲线） — <a class="src" href="https://www.toutiao.com/w/1881460733470796/">链接</a></td><td>2026</td><td><span class="lv lv-X">X</span></td></tr>
+</table>
+</div>
+
+<footer>
+整理于 2026-11-18 · 文件位置 notes/全能的野人哥-观点整理.html · 所有观点归属原作者，本文仅作个人学习整理与证据分级，不构成投资建议。
+</footer>
+</div>
+
+<script>
+const P=[
+{t:"核心心法",l:"B",h:"慢就是快，保住本金第一",b:"个人交易守则被多篇来源一致引用；行情不对就空仓，宁可空仓也不轻易做。",q:"原话转录：\"野哥现在就 20 的仓位了，野哥在控制回撤这一块啊，那已经无敌啊…教你们一句话，高手买入龙头，超级高手卖出龙头。\"",s:"S7、S2、S14"},
+{t:"核心心法",l:"C",h:"卖飞是常态，止损不是失败",b:"落袋才是真实的，还在桌上都只是盘中富贵；卖飞说明选股没问题，别急着追回；死扛才是深渊。",q:"22 条整理第 1、3 条：\"大赚时要离场，大亏时要进场…只要还在桌上，都只是盘中富贵\"\"不要用后视镜看交易，也不要意淫手中杂毛会反转。\"",s:"S1"},
+{t:"核心心法",l:"X",h:"\"不做 T\" 与 \"开店模式做 T\" 冲突",b:"早期整理稿说做 T 本质是猜、只能当解套工具；2026 年本人原帖出现\"开店模式…正 T、反 T 操作的底层原理\"。不能两套都当铁律。",q:"A 级原文：\"开店模式，三板斧搭配个股重心，盘中同步交流。依托最小阻力线，判断重心向上还是向下，作为正 T、反 T 操作的底层原理。\"",s:"S1 vs S2、S16"},
+{t:"情绪周期",l:"C",h:"四阶段：复苏 / 高潮 / 退潮 / 冰点",b:"复苏高潮择优布局，退潮缩仓少出手，冰点停止交易。散户相对机构的最大优势就是能随时空仓。",q:"\"在他看来，散户相较于机构最大的优势便是能够随时空仓，不必被动持仓抵御系统性调整。\"",s:"S8"},
+{t:"情绪周期",l:"B",h:"退潮期：聚焦核心，核心多一条命",b:"盘中出现大面积炸板即退潮初期迹象，此时聚焦核心票；转\"今天的多头就是明天的空头\"。",q:"原话转录：\"这里是有这种退潮初期的迹象，也就是说这个阶段你要聚焦核心啊，核心会多一条命啊…今天的多头就是明天的空头，那今天的空头就是明天的什么啊，你自己去悟。\"",s:"S7"},
+{t:"情绪周期",l:"C",h:"弱修复没买点，强修复才是介入点",b:"退潮初期分延续分歧与弱修复。弱修复基本无买点，硬做只宜尾盘套利；只有次日高开高走的强修复才是好买点。",q:"22 条整理第 4 条原文。",s:"S1"},
+{t:"情绪周期",l:"C",h:"买在分歧转一致，卖在一致转分歧",b:"人声鼎沸处赚共识溢价（分歧转一致时买），无人问津时赚预期差（逻辑扎实但未发酵时埋伏），并配\"逻辑止损\"。",q:"第 18 次连线归纳：\"交易的本质是在共识与预期差中找平衡点…买在分歧转一致，卖在一致转分歧。\" 注意该转述标题方向与课程目录相反，见矛盾表。",s:"S10 vs S14"},
+{t:"战法体系",l:"A",h:"六大战法（2026-11 定稿口径）",b:"①龙空龙（主线龙头连板、弱转强）②分支极限拉扯 ③双破尾盘 ④形态首板 ⑤地天板 ⑥时间周期尾盘。",q:"原帖原文：\"野哥6大战法：1龙空龙战法，主线龙头连板，弱转强；2分支极限拉扯，3双破尾盘，4形态首板，5地天板战法，6时间周期尾盘战法。\"",s:"S2、S4"},
+{t:"战法体系",l:"A",h:"极限拉扯 = 贪婪与恐惧在两个值间互返",b:"股价从 B 点到 C 点剧烈波动，题材带来资金瞬间博弈、释放的空头体量小，属于资金错杀。对应首阴、反包。",q:"原帖原文：\"极限拉扯，就是股价从B点到C点走出剧烈的价格波动。由题材带来资金瞬间博弈，释放出来的空头体量很小，这种下跌属于资金错杀。\"",s:"S17、S15"},
+{t:"战法体系",l:"A",h:"双破尾盘 = 破 5 日线 + 破当日分时价",b:"不是连板，但还有少量空头要释放。两破之后尾盘空头释放干净才是买点；若收盘前跌停，顺延到次日竞价，不抢当天跳水。",q:"原帖原文：\"5日线为一破，又会破当天的分时线价格，为二破…如果它在收盘前，股价处于一个跌停状态，那么此时尾盘竞价关注点会自动延升为次日的早盘竞价。\"",s:"S15"},
+{t:"战法体系",l:"A",h:"龙空龙：主线连板 + 空仓纪律",b:"龙空龙主线是连板龙头/主线纵向趋势；残影是极限拉扯、形态首板、尾盘双破、地量地价。没有合格标的就空仓。",q:"原帖标签：\"龙空龙主线：1连板龙头 1.1主线纵向趋势；龙空龙残影：2.极限拉扯 3.形态首板 4.尾盘双破 5.地量地价\"",s:"S2、S16"},
+{t:"战法体系",l:"A",h:"五大战法闭环（较早口径）",b:"龙头战法（最强，五星）→ 极限拉扯（四星）→ 双破尾盘（三星）→ 形态首板（一星）→ 地量地价分时四循环（最弱，2026-08 标注暂停）。",q:"注：此版本见于 S15 原帖与 S18（AI 复刻，仅作旁证），与六大战法口径并存，数量不一致。",s:"S15、S18"},
+{t:"选股身位",l:"C",h:"身位 = 地位 + 排位 + 辨识度",b:"有身位＝前排龙头、换手充分、能带动板块；没身位＝后排跟风、被动涨跌、没先手。只吸龙头和有辨识度的中军，不碰杂毛。",q:"22 条整理第 7 条；低吸清单总纲：\"只吸龙头/有辨识度中军，不碰杂毛；低吸赚盈亏比，和打板追求确定性不一样。\"",s:"S1、S11"},
+{t:"选股身位",l:"C",h:"龙头 / 中军 / 补涨龙 / 穿越龙",b:"中军：百亿市值 + 机构游资共振，沿趋势线温和上行，破 20 线走人；补涨龙：高度约为龙头的 50%–70%，无独立带动性，一字买不到、能买到多是坑；穿越龙：旧周期退潮抗跌、新周期领涨。",q:"财富号转载原文口诀。注意这是 C 级转载，非本人原帖。",s:"S12"},
+{t:"选股身位",l:"C",h:"高切低：龙头 7 板以上才有",b:"高切低只在龙头断板当天发生，因为资金找性价比。龙头至少 7 板打开空间才产生补涨龙逻辑，低于 7 板不存在。",q:"22 条整理第 6、10 条。属经验规律，监管规则一变即失效。",s:"S1"},
+{t:"买卖点",l:"A",h:"盘中赛马：3–8 只入池，谁先走出谁的头马",b:"每日复盘选 3–8 只进观察池（一星到五星评级，五星最强）；次日从竞价开始跟踪，只看是否走出最小阻力线。禁入铁律：一字板（资金板）不参与、涨停次日竞价不参与。",q:"原帖原文：\"一字板为资金板，资金板不直接参与；涨停次日竞价不直接参与。所有交易纪律无条件遵守，杜绝主观臆测操作。\"",s:"S2、S3"},
+{t:"买卖点",l:"A",h:"炸板次日：竞价割 or 10 点不见",b:"两种二选一，看你以题材为抓手还是以情绪值量化为抓手。选\"10 点不见\"者，竞价起先删掉自选，10 点再加回来——避免在最波动的时段暴露人性弱点。",q:"原帖原文：\"从竞价开始，就需要先删掉，到了10点再加进来…不要随时随地暴露你的人性弱点。\" 条件是要有周期测压值 + 同幅波动 + 流畅高频，且分时能看到正 ACB。",s:"S5"},
+{t:"买卖点",l:"C",h:"5 类低吸清单",b:"①黄金坑（大阳后主动挖坑，圆弧底坑底）②红盘突破回踩 ③换手分歧假阴（假阴真阳）④龙头首阴（次日无论盈亏尽量走）⑤二波（7 板空间龙回踩 10/20 日线，第三根阳线确认）。",q:"第三方整理，前提总纲与本人\"只吸龙头中军\"一致，但具体分类未见本人原帖。",s:"S11"},
+{t:"买卖点",l:"C",h:"断板反包：传统版 vs 改良版",b:"传统版用于热度高涨期（3–5 板中军，断板当日 -1%~-4% 尾盘介入）；改良版用于量化震荡行情（断板后连续两日小跌、累计 6% 内、缩量，第三日低开企稳低吸）。板块指数连阴、龙头跌停、政策利空任一出现即禁用。",q:"注意：具体百分比来自 C 级二手整理，无统计支撑。",s:"S8"},
+{t:"主力行为",l:"C",h:"资金异动与建仓识别",b:"消息滞后、资金先行；多只关联票同步出现蚂蚁般波浪式异动＝主力统一建仓。异动后直接沿 5/10 日线上攻是强庄，先挖坑洗盘的是弱庄。",q:"22 条整理第 17 条。",s:"S1"},
+{t:"主力行为",l:"C",h:"出货信号：墓碑线 / 对倒 / 无量拉",b:"老庄股长期小阳小阴后突然涨停＝离场；游资票顶部巨量墓碑线或大阴线＝离场；庄股拉升无量、量价背离、分时频繁对倒＝少碰。",q:"22 条整理第 19 条。",s:"S1"},
+{t:"主力行为",l:"B",h:"资金板 vs 情绪板：一个在天一个在地",b:"资金堆积上去的股价是资金板，不是多空博弈的大众情绪。断板后次日两者表现本质不同；不符合量化的标的通常只有一条命，想跑都不一定跑得出来。",q:"原话转录：\"用资金堆积上去的股价，就是资金板，不是多空博弈的大众情绪…以后尽量少去研究游资榜，这种教训再也不想遇到第二次。\"",s:"S6、S5"},
+{t:"仓位风控",l:"A",h:"442 资金管理：控制回撤优先",b:"40% 固收类做永久底仓安全垫、40% 短线交易、20% 期权义务仓（无基础者把这部分转回固收）。超短手法不用改，靠仓位锁风险。",q:"原帖原文：\"适合采用442仓位体系…核心是控制回撤优先。咱们超短的交易手法本身不用改动，激进的进攻策略也可以保留，依靠仓位管理把风险锁住。\"",s:"S2、S4"},
+{t:"仓位风控",l:"C",h:"精细化仓位：2–3 成 / 5–7 成 / 空仓",b:"机会模糊只 2–3 成试错（单笔亏损上限总资金 2%）；情绪+题材+量价+均线四项共振才上 5–7 成；板块集体退潮、批量跌停直接空仓。下跌中禁止不断加仓摊薄。",q:"与 442 并存，口径不同（442 是大类配置，这组是股票仓位内部调节），但与 C 级\"90% 胜率可满仓\"仍冲突。",s:"S8、S1"},
+{t:"仓位风控",l:"C",h:"三类止损 + 分层止盈",b:"止损：逻辑止损（题材退潮）、点位止损（跌破 20 日线收盘）、时间止损（3 日横盘不动走人）。止盈：中位股 15%–20% 分两批、中军突破 20% 减半仓、反包标的次日冲高 8% 减半。",q:"C 级整理，数值无统计支撑，仅看结构（逻辑+价格+时间三维度止损）。",s:"S8"},
+{t:"交易心理",l:"B",h:"轻指数重题材，看不懂就不做",b:"震荡缩量期\"不知道什么是对什么是错，套不住你就是我的错\"；总龙\"只看不做\"，买进去卡异动对短线生态是毁灭式打击，至少三板放人。",q:"原话转录：\"我们这里要轻指数重题材啊…像这种总龙，情绪龙只能留给你看了，不要去买…所以只看不去做啊。\"",s:"S6"},
+{t:"交易心理",l:"B",h:"反弹就冲进去 = 错误交易系统",b:"单日复盘里他用大量篇幅讲系统而非预测：昨天预期套利，今天强反弹，明天套利到手就走，不因单日反弹追高。",q:"第三方评述：\"他最值得记住的一句话是'看见反弹就冲进去属于错误交易系统'。\" 同文记录当日量能降至 1.8 万亿、高位科技后排规避、AI 应用/算力与机器人（灵巧手、工业手臂）值得关注。",s:"S13"},
+{t:"交易心理",l:"C",h:"大科技：是反弹不是反转",b:"补仓后冲高要降成本，不要想在上面再挣一笔；确定性标的看科创 25、沪深 150、中证 250 等；防守白水拿利润格局。",q:"原话转录（B 级）：\"这里不是反转，是反弹，所以说你补了之后，冲高的时候你就要干什么，要降低你的成本，而不是想在这上面还挣一笔。\"",s:"S7"},
+{t:"交易心理",l:"C",h:"系统铁律与四类纠错",b:"交易系统进化前不能乱改，开仓/加仓/减仓理由固定，卖出逻辑与买入一致，保本第一（跌回成本线清仓）。盈利模式可复制才算找到确定性。",q:"22 条整理第 21、22 条；四类纠错（买错/卖错/节奏错/系统错）的完整版仅见于 AI 复刻角色 S18，不单独采信。",s:"S1"}
+];
+
+const topics=[...new Set(P.map(p=>p.t))];
+const box=document.getElementById('pts');
+function render(f,q){
+  q=(q||'').trim().toLowerCase();
+  let html='';
+  topics.forEach(t=>{
+    const items=P.map((p,i)=>({...p,i})).filter(p=>p.t===t && (f==='all'||p.l===f) &&
+      (!q || (p.h+p.b+(p.q||'')+p.s).toLowerCase().includes(q)));
+    if(!items.length)return;
+    html+=`<div class="topic-title">${t} <span style="font-size:11px;color:var(--muted);font-weight:400">${items.length} 条</span></div><div class="grid">`;
+    items.forEach(p=>{
+      html+=`<div class="pt" data-i="${p.i}" data-l="${p.l}">
+        <div class="hd"><h3>${p.h}</h3><span class="lv lv-${p.l}">${p.l}</span></div>
+        <p class="body">${p.b}</p>
+        <div class="meta">来源 <span class="src-id">${p.s}</span><span class="toggle">▸ 展开原文</span></div>
+        ${p.q?`<div class="more"><b>原文/摘录：</b>${p.q}<br><b>来源：</b>${p.s}</div>`:''}
+      </div>`;
+    });
+    html+='</div>';
+  });
+  box.innerHTML=html||'<div class="card">没有匹配的观点。</div>';
+  box.querySelectorAll('.pt').forEach(el=>el.addEventListener('click',()=>{
+    el.classList.toggle('open');
+    const t=el.querySelector('.toggle'); if(t)t.textContent=el.classList.contains('open')?'▾ 收起':'▸ 展开原文';
+  }));
+}
+let filter='all';
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));
+  c.classList.add('on');filter=c.dataset.f;render(filter,document.getElementById('q').value);
+}));
+document.getElementById('q').addEventListener('input',e=>render(filter,e.target.value));
+render('all','');
+</script>
+</body>
+</html>

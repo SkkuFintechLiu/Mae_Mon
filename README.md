@@ -17,6 +17,8 @@ Python 3.10+，标准库实现，无需安装下载仓库脚本。已接入ETF�
 
 **研究笔记整理**：开源策略学习、独立判断与方法拓展见[策略学习笔记](docs/github_references.md)。
 
+**完整笔记**：[按主题浏览研究笔记与图表](docs/research-notes/README.md)。
+
 ## 私有仓库快照与本机配置
 
 私有仓库仅保存筛选后的代码、测试与文档，不含行情、研究数据库、原始授权、完整配置或历史回执；不是完整可恢复备份。新克隆可运行 `python3 -B -m marketlab.init_local_storage` 创建仅供本机使用的路径配置；已有配置时拒绝覆盖。该命令不创建持久库、不恢复历史、不授予数据或回测权限，依赖原账本的入口仍会安全拒绝运行。新克隆的配置由 `.gitignore` 忽略；已经被 Git 跟踪的配置不受忽略规则保护，提交前仍需核对。合成测试可运行 `python3 -B -m pytest -q tests/test_init_local_storage.py tests/test_github_strategy_learning.py tests/test_synthetic_sma_research.py tests/test_synthetic_temporal_research.py tests/test_synthetic_zscore_research.py`。

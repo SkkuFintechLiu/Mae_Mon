@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1980" viewBox="0 0 1400 1980">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="24" y="24" width="1352" height="1932" rx="18" fill="#FFFFFF" stroke="#E6E4DC" stroke-width="2"/>
+<text x="700" y="92" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="42" fill="#2C2C2A" text-anchor="middle" font-weight="bold">通缩 · 存款搬家 · 逆全球化：完整传导网络</text>
+<text x="700" y="142" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="25" fill="#5F5E5A" text-anchor="middle" font-weight="normal">两个负反馈环 · 四条跨环咬合边 · 两个可干预枢纽</text>
+<line x1="180" y1="168" x2="1220" y2="168" stroke="#E6E4DC" stroke-width="2"/>
+<rect x="60" y="195" width="540" height="815" rx="20" fill="#EFF5FC" stroke="#B5D4F4" stroke-width="2"/>
+<rect x="800" y="195" width="540" height="815" rx="20" fill="#FDF0EC" stroke="#F5C4B3" stroke-width="2"/>
+<text x="330" y="240" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="27" fill="#185FA5" text-anchor="middle" font-weight="bold">环一 · 信用链</text>
+<text x="1070" y="240" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="27" fill="#993C1D" text-anchor="middle" font-weight="bold">环二 · 收入链</text>
+<rect x="110" y="268" width="440" height="78" rx="10" fill="#FFFFFF" stroke="#378ADD" stroke-width="2"/>
+<text x="330.0" y="300" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="24" fill="#2C2C2A" text-anchor="middle" font-weight="bold">地方城投债务</text>
+<text x="330.0" y="328" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">隐性负债 · 现金流弱</text>
+<rect x="110" y="398" width="440" height="78" rx="10" fill="#FFFFFF" stroke="#378ADD" stroke-width="2"/>
+<text x="330.0" y="430" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="24" fill="#2C2C2A" text-anchor="middle" font-weight="bold">城投退平台 → 信用重定价</text>
+<text x="330.0" y="458" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">隐性担保消失 · 融资成本上升</text>
+<rect x="110" y="528" width="440" height="78" rx="10" fill="#FFFFFF" stroke="#378ADD" stroke-width="2"/>
+<text x="330.0" y="560" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="24" fill="#2C2C2A" text-anchor="middle" font-weight="bold">REITs 资产出表</text>
+<text x="330.0" y="588" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">存量资产证券化 · 需长钱接盘</text>
+<rect x="110" y="658" width="440" height="126" rx="12" fill="#FFFFFF" stroke="#185FA5" stroke-width="2.5"/>
+<text x="330.0" y="692" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="20" fill="#185FA5" text-anchor="middle" font-weight="bold">枢纽 A</text>
+<text x="330.0" y="724" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="26" fill="#2C2C2A" text-anchor="middle" font-weight="bold">金融共识</text>
+<text x="330.0" y="750" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">量化看波动 / 险资看久期 / 社保看安全</text>
+<text x="330.0" y="772" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">三方估值锚不一致 → 卖不动</text>
+<line x1="330" y1="346" x2="330" y2="392" stroke="#378ADD" stroke-width="2.2"/>
+<polygon points="330,392 324.9204290690437,382.2430558494279 335.0795709309563,382.2430558494279" fill="#378ADD"/>
+<line x1="330" y1="476" x2="330" y2="522" stroke="#378ADD" stroke-width="2.2"/>
+<polygon points="330,522 324.9204290690437,512.2430558494278 335.0795709309563,512.2430558494278" fill="#378ADD"/>
+<line x1="330" y1="606" x2="330" y2="652" stroke="#378ADD" stroke-width="2.2"/>
+<polygon points="330,652 324.9204290690437,642.2430558494278 335.0795709309563,642.2430558494278" fill="#378ADD"/>
+<path d="M110 721 L84 721 L84 307 L110 307" fill="none" stroke="#A32D2D" stroke-width="2.2" stroke-dasharray="7 5"/>
+<line x1="110" y1="307" x2="132" y2="307" stroke="#A32D2D" stroke-width="2.2"/>
+<polygon points="132,307 122.24305584942788,312.0795709309563 122.24305584942788,301.9204290690437" fill="#A32D2D"/>
+<text x="330" y="825" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="20" fill="#A32D2D" text-anchor="middle" font-weight="normal">卖不动 → 债务出不了表 → 债务累积</text>
+<rect x="850" y="268" width="440" height="78" rx="10" fill="#FFFFFF" stroke="#D85A30" stroke-width="2"/>
+<text x="1070.0" y="300" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="24" fill="#2C2C2A" text-anchor="middle" font-weight="bold">生产工具受限</text>
+<text x="1070.0" y="328" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">资本深化受阻（外生冲击）</text>
+<rect x="850" y="398" width="440" height="78" rx="10" fill="#FFFFFF" stroke="#D85A30" stroke-width="2"/>
+<text x="1070.0" y="430" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="24" fill="#2C2C2A" text-anchor="middle" font-weight="bold">产业链传导不畅</text>
+<text x="1070.0" y="458" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">上游涨价传不到下游 · 利润被挤</text>
+<rect x="850" y="528" width="440" height="78" rx="10" fill="#FFFFFF" stroke="#D85A30" stroke-width="2"/>
+<text x="1070.0" y="560" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="24" fill="#2C2C2A" text-anchor="middle" font-weight="bold">劳动市场拥挤</text>
+<text x="1070.0" y="588" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">招聘收缩 · 工资受压</text>
+<rect x="850" y="658" width="440" height="126" rx="12" fill="#FFFFFF" stroke="#993C1D" stroke-width="2.5"/>
+<text x="1070.0" y="692" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="20" fill="#993C1D" text-anchor="middle" font-weight="bold">枢纽 B</text>
+<text x="1070.0" y="724" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="26" fill="#2C2C2A" text-anchor="middle" font-weight="bold">收入预期</text>
+<text x="1070.0" y="750" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">预防性储蓄上升 · 消费降级</text>
+<text x="1070.0" y="772" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">收入预期不修 → 存款继续外流</text>
+<line x1="1070" y1="346" x2="1070" y2="392" stroke="#D85A30" stroke-width="2.2"/>
+<polygon points="1070,392 1064.9204290690436,382.2430558494279 1075.0795709309564,382.2430558494279" fill="#D85A30"/>
+<line x1="1070" y1="476" x2="1070" y2="522" stroke="#D85A30" stroke-width="2.2"/>
+<polygon points="1070,522 1064.9204290690436,512.2430558494278 1075.0795709309564,512.2430558494278" fill="#D85A30"/>
+<line x1="1070" y1="606" x2="1070" y2="652" stroke="#D85A30" stroke-width="2.2"/>
+<polygon points="1070,652 1064.9204290690436,642.2430558494278 1075.0795709309564,642.2430558494278" fill="#D85A30"/>
+<path d="M1290 721 L1316 721 L1316 437 L1290 437" fill="none" stroke="#A32D2D" stroke-width="2.2" stroke-dasharray="7 5"/>
+<line x1="1290" y1="437" x2="1268" y2="437" stroke="#A32D2D" stroke-width="2.2"/>
+<polygon points="1268,437 1277.756944150572,431.9204290690437 1277.756944150572,442.0795709309563" fill="#A32D2D"/>
+<text x="1070" y="825" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="20" fill="#A32D2D" text-anchor="middle" font-weight="normal">需求走弱 → 传导更不畅</text>
+<text x="700" y="240" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="25" fill="#5F5E5A" text-anchor="middle" font-weight="bold">跨环咬合</text>
+<line x1="700" y1="262" x2="700" y2="960" stroke="#E6E4DC" stroke-width="2" stroke-dasharray="4 6"/>
+<rect x="632" y="286" width="136" height="82" rx="10" fill="#FFFFFF" stroke="#888780" stroke-width="1.8"/>
+<text x="700" y="316" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="18" fill="#2C2C2A" text-anchor="middle" font-weight="bold">①  存款外流 / 黄金</text>
+<text x="700" y="344" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="16" fill="#888780" text-anchor="middle" font-weight="normal">跨环传导</text>
+<line x1="628" y1="327" x2="606" y2="327" stroke="#888780" stroke-width="1.8"/>
+<polygon points="606,327 615.7569441505722,321.9204290690437 615.7569441505722,332.0795709309563" fill="#888780"/>
+<line x1="772" y1="327" x2="794" y2="327" stroke="#888780" stroke-width="1.8"/>
+<polygon points="794,327 784.2430558494278,332.0795709309563 784.2430558494278,321.9204290690437" fill="#888780"/>
+<rect x="632" y="406" width="136" height="82" rx="10" fill="#FFFFFF" stroke="#888780" stroke-width="1.8"/>
+<text x="700" y="436" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="18" fill="#2C2C2A" text-anchor="middle" font-weight="bold">②  财政收缩 → 岗位</text>
+<text x="700" y="464" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="16" fill="#888780" text-anchor="middle" font-weight="normal">跨环传导</text>
+<line x1="628" y1="447" x2="606" y2="447" stroke="#888780" stroke-width="1.8"/>
+<polygon points="606,447 615.7569441505722,441.9204290690437 615.7569441505722,452.0795709309563" fill="#888780"/>
+<line x1="772" y1="447" x2="794" y2="447" stroke="#888780" stroke-width="1.8"/>
+<polygon points="794,447 784.2430558494278,452.0795709309563 784.2430558494278,441.9204290690437" fill="#888780"/>
+<rect x="632" y="526" width="136" height="82" rx="10" fill="#FFFFFF" stroke="#888780" stroke-width="1.8"/>
+<text x="700" y="556" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="18" fill="#2C2C2A" text-anchor="middle" font-weight="bold">③  融资成本上升</text>
+<text x="700" y="584" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="16" fill="#888780" text-anchor="middle" font-weight="normal">跨环传导</text>
+<line x1="628" y1="567" x2="606" y2="567" stroke="#888780" stroke-width="1.8"/>
+<polygon points="606,567 615.7569441505722,561.9204290690437 615.7569441505722,572.0795709309563" fill="#888780"/>
+<line x1="772" y1="567" x2="794" y2="567" stroke="#888780" stroke-width="1.8"/>
+<polygon points="794,567 784.2430558494278,572.0795709309563 784.2430558494278,561.9204290690437" fill="#888780"/>
+<rect x="632" y="646" width="136" height="82" rx="10" fill="#FFFFFF" stroke="#888780" stroke-width="1.8"/>
+<text x="700" y="676" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="18" fill="#2C2C2A" text-anchor="middle" font-weight="bold">④  银行信贷收缩</text>
+<text x="700" y="704" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="16" fill="#888780" text-anchor="middle" font-weight="normal">跨环传导</text>
+<line x1="628" y1="687" x2="606" y2="687" stroke="#888780" stroke-width="1.8"/>
+<polygon points="606,687 615.7569441505722,681.9204290690437 615.7569441505722,692.0795709309563" fill="#888780"/>
+<line x1="772" y1="687" x2="794" y2="687" stroke="#888780" stroke-width="1.8"/>
+<polygon points="794,687 784.2430558494278,692.0795709309563 784.2430558494278,681.9204290690437" fill="#888780"/>
+<text x="60" y="1092" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="27" fill="#2C2C2A" text-anchor="start" font-weight="bold">四条跨环咬合边（缺任何一条，网络都不闭合）</text>
+<rect x="60" y="1112" width="1280" height="56" rx="9" fill="#F7F7F5" stroke="#E6E4DC" stroke-width="1.2"/>
+<text x="96" y="1149" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="24" fill="#185FA5" text-anchor="start" font-weight="bold">①</text>
+<text x="150" y="1149" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="22" fill="#2C2C2A" text-anchor="start" font-weight="normal">枢纽 B 收入预期↓ → 存款外流 / 黄金储蓄 → 枢纽 A 金融共识更难形成</text>
+<rect x="60" y="1178" width="1280" height="56" rx="9" fill="#F7F7F5" stroke="#E6E4DC" stroke-width="1.2"/>
+<text x="96" y="1215" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="24" fill="#993C1D" text-anchor="start" font-weight="bold">②</text>
+<text x="150" y="1215" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="22" fill="#2C2C2A" text-anchor="start" font-weight="normal">城投债务 → 地方财政收缩 → 公共服务与岗位减少 → 劳动市场更拥挤</text>
+<rect x="60" y="1244" width="1280" height="56" rx="9" fill="#F7F7F5" stroke="#E6E4DC" stroke-width="1.2"/>
+<text x="96" y="1281" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="24" fill="#185FA5" text-anchor="start" font-weight="bold">③</text>
+<text x="150" y="1281" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="22" fill="#2C2C2A" text-anchor="start" font-weight="normal">金融无共识 → 实体融资成本与股权融资受阻 → 产业链更不畅</text>
+<rect x="60" y="1310" width="1280" height="56" rx="9" fill="#F7F7F5" stroke="#E6E4DC" stroke-width="1.2"/>
+<text x="96" y="1347" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="24" fill="#993C1D" text-anchor="start" font-weight="bold">④</text>
+<text x="150" y="1347" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="22" fill="#2C2C2A" text-anchor="start" font-weight="normal">存款外流 → 银行负债不稳 → 信贷收缩 → 实体融资更难</text>
+<text x="60" y="1420" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="27" fill="#2C2C2A" text-anchor="start" font-weight="bold">两个真枢纽 · 两个干预点（其余节点都是传导或结果）</text>
+<rect x="60" y="1444" width="620" height="166" rx="14" fill="#EFF5FC" stroke="#378ADD" stroke-width="2"/>
+<text x="370" y="1486" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="25" fill="#185FA5" text-anchor="middle" font-weight="bold">枢纽 A · 金融共识</text>
+<text x="370" y="1524" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="22" fill="#2C2C2A" text-anchor="middle" font-weight="bold">动 A：长钱入市 + 统一估值锚</text>
+<text x="370" y="1558" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">改社保险资考核久期 · 提高 REITs 底层现金流质量</text>
+<text x="370" y="1586" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">见效快，但只是给漏水的桶接水</text>
+<rect x="720" y="1444" width="620" height="166" rx="14" fill="#FDF0EC" stroke="#D85A30" stroke-width="2"/>
+<text x="1030" y="1486" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="25" fill="#993C1D" text-anchor="middle" font-weight="bold">枢纽 B · 收入预期</text>
+<text x="1030" y="1524" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="22" fill="#2C2C2A" text-anchor="middle" font-weight="bold">动 B：转移支付 + 社保兜底</text>
+<text x="1030" y="1558" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">降预防性储蓄 · 抬消费倾向 · 稳工资</text>
+<text x="1030" y="1586" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="19" fill="#5F5E5A" text-anchor="middle" font-weight="normal">慢但治本：B 是源头，先 B 后 A，至少同步</text>
+<text x="60" y="1668" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="27" fill="#2C2C2A" text-anchor="start" font-weight="bold">怎么验证国家真的动了这两个枢纽（看动作，不看表态）</text>
+<circle cx="86" cy="1701" r="7" fill="#0F6E56"/>
+<text x="108" y="1708" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="21" fill="#2C2C2A" text-anchor="start" font-weight="normal">社保险资长钱入市的考核办法是否实改、实际配置比例是否上升</text>
+<circle cx="86" cy="1741" r="7" fill="#0F6E56"/>
+<text x="108" y="1748" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="21" fill="#2C2C2A" text-anchor="start" font-weight="normal">REITs 发行规模、认购倍数、上市后破发率</text>
+<circle cx="86" cy="1781" r="7" fill="#0F6E56"/>
+<text x="108" y="1788" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="21" fill="#2C2C2A" text-anchor="start" font-weight="normal">企业中长贷：搬家资金有没有落到实体，而非二级市场空转</text>
+<circle cx="86" cy="1821" r="7" fill="#0F6E56"/>
+<text x="108" y="1828" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="21" fill="#2C2C2A" text-anchor="start" font-weight="normal">居民存款与黄金持仓的边际变化（比存量水平更能说明预期转向）</text>
+<circle cx="86" cy="1861" r="7" fill="#0F6E56"/>
+<text x="108" y="1868" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="21" fill="#2C2C2A" text-anchor="start" font-weight="normal">社保支出与工资在国民收入分配中的占比</text>
+<line x1="180" y1="1904" x2="1220" y2="1904" stroke="#E6E4DC" stroke-width="2"/>
+<text x="700" y="1942" font-family="Hiragino Sans GB, PingFang SC, Heiti SC, sans-serif" font-size="20" fill="#5F5E5A" text-anchor="middle" font-weight="normal">结构上闭合 · 唯一外生输入：生产工具受限 / 逆全球化 · 可干预点只有两个</text>
+</svg>

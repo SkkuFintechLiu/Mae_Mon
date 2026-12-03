@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《简历我来教你写！简历四要原则》视频整理 · 码士集团涛哥</title>
+<style>
+  :root{
+    --bg:#f7f8fa; --card:#ffffff; --ink:#1a1d23; --ink2:#4a5058; --muted:#8a919c;
+    --line:#e3e6eb; --accent:#2f6df6; --accent-soft:#eaf1ff;
+    --warn:#c2410c; --warn-soft:#fff4ec; --ok:#0f766e; --ok-soft:#e9f7f5;
+    --no:#b91c1c; --no-soft:#fdecec;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.72; font-size:15px; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:960px; margin:0 auto; padding:40px 24px 80px}
+  header.top{border-bottom:2px solid var(--ink); padding-bottom:22px; margin-bottom:8px}
+  .kicker{font-size:12px; letter-spacing:.16em; color:var(--muted); text-transform:uppercase; margin-bottom:10px}
+  h1{font-size:27px; line-height:1.35; margin:0 0 14px; font-weight:700; letter-spacing:-.01em}
+  .meta{font-size:13px; color:var(--ink2); display:flex; flex-wrap:wrap; gap:6px 18px}
+  .meta b{color:var(--ink); font-weight:600}
+  nav.toc{display:flex; flex-wrap:wrap; gap:8px; margin:22px 0 34px}
+  nav.toc a{
+    font-size:12.5px; padding:5px 11px; border:1px solid var(--line); border-radius:999px;
+    color:var(--ink2); text-decoration:none; background:var(--card); transition:.15s;
+  }
+  nav.toc a:hover{border-color:var(--accent); color:var(--accent); background:var(--accent-soft)}
+  section{margin-bottom:46px; scroll-margin-top:20px}
+  h2{font-size:18px; margin:0 0 6px; font-weight:700; display:flex; align-items:baseline; gap:9px}
+  h2 .num{font-size:12px; color:var(--accent); font-weight:700; letter-spacing:.1em; font-variant-numeric:tabular-nums}
+  .lead{font-size:13.5px; color:var(--muted); margin:0 0 18px}
+  .verdict{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent);
+    border-radius:8px; padding:20px 22px; margin-bottom:16px;
+  }
+  .verdict p{margin:0 0 10px}
+  .verdict p:last-child{margin:0}
+  .verdict .tagline{font-size:16px; font-weight:600; line-height:1.6}
+
+  /* 时间轴 */
+  .tl{position:relative; padding-left:26px}
+  .tl::before{content:""; position:absolute; left:7px; top:6px; bottom:6px; width:2px; background:var(--line)}
+  .tl-item{position:relative; margin-bottom:22px}
+  .tl-item::before{
+    content:""; position:absolute; left:-24px; top:7px; width:9px; height:9px; border-radius:50%;
+    background:var(--card); border:2px solid var(--accent);
+  }
+  .tl-time{font-size:12px; color:var(--accent); font-variant-numeric:tabular-nums; font-weight:600; letter-spacing:.04em}
+  .tl-title{font-size:15px; font-weight:600; margin:2px 0 6px}
+  .tl-body{font-size:13.5px; color:var(--ink2)}
+
+  /* 原则卡 */
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:9px; padding:16px 17px;
+    transition:.15s;
+  }
+  .card:hover{border-color:#cfd6e0; box-shadow:0 2px 12px rgba(20,30,50,.05)}
+  .card.no{border-top:3px solid var(--no)}
+  .card.yes{border-top:3px solid var(--ok)}
+  .card .idx{font-size:11px; color:var(--muted); font-variant-numeric:tabular-nums; letter-spacing:.08em}
+  .card h3{font-size:15px; margin:4px 0 9px; font-weight:650}
+  .card .say{font-size:13px; color:var(--ink2); margin:0 0 10px}
+  .card .act{font-size:12.5px; color:var(--ink2); background:#f4f6f9; border-radius:6px; padding:9px 11px; margin:0}
+  .card .act b{color:var(--ink)}
+
+  /* 样例 */
+  .doc{
+    background:#fbfbfc; border:1px solid var(--line); border-radius:8px; padding:18px 20px; margin-top:14px;
+    font-size:13px; line-height:1.85; color:#232830;
+  }
+  .doc .h{font-weight:700; font-size:13.5px; margin:14px 0 8px; padding-bottom:5px; border-bottom:1px solid #e8eaee}
+  .doc .h:first-child{margin-top:0}
+  .doc p{margin:0 0 8px}
+  .doc .mk{color:var(--accent); font-weight:600}
+  .doc .blur{background:#e9ecf1; color:transparent; border-radius:3px; padding:0 26px; user-select:none}
+  .doc .note{font-size:12px; color:var(--muted); margin-top:10px}
+  ul.tight{margin:8px 0 0; padding-left:20px}
+  ul.tight li{margin-bottom:6px; font-size:13.5px}
+
+  table{width:100%; border-collapse:collapse; font-size:13px; margin-top:12px; background:var(--card)}
+  th,td{text-align:left; padding:9px 11px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{background:#f2f4f7; font-weight:600; font-size:12px; color:var(--ink2); letter-spacing:.03em}
+  td.t{font-variant-numeric:tabular-nums; color:var(--accent); white-space:nowrap; font-size:12px}
+  tr:last-child td{border-bottom:none}
+
+  .box{border-radius:8px; padding:16px 18px; margin-top:14px; font-size:13.5px}
+  .box.warn{background:var(--warn-soft); border:1px solid #f5d6c2; border-left:4px solid var(--warn)}
+  .box.ok{background:var(--ok-soft); border:1px solid #c6e8e3; border-left:4px solid var(--ok)}
+  .box.info{background:var(--accent-soft); border:1px solid #d3e2ff; border-left:4px solid var(--accent)}
+  .box h4{margin:0 0 8px; font-size:13.5px; font-weight:700}
+  .box p:last-child{margin-bottom:0}
+  .box ul{margin:8px 0 0; padding-left:18px}
+  .box li{margin-bottom:5px}
+
+  .src{font-size:12.5px; color:var(--muted); margin-top:10px}
+  .src a{color:var(--accent); text-decoration:none; border-bottom:1px dotted var(--accent)}
+  code{background:#eef1f5; padding:1px 5px; border-radius:4px; font-size:12.5px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  footer{margin-top:60px; padding-top:20px; border-top:1px solid var(--line); font-size:12px; color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="kicker">抖音视频整理 · 内容归档</div>
+  <h1>简历我来教你写！简历四要原则</h1>
+  <div class="meta">
+    <span>作者 <b>码士集团–涛哥–金牌讲师</b></span>
+    <span>发布 <b>2026-11-05 17:40</b></span>
+    <span>时长 <b>07:33</b></span>
+    <span>数据 <b>赞 144 · 评 102 · 藏 102 · 转 10</b></span>
+    <span>账号 <b>粉丝 110 · 获赞 1265</b></span>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#s1">01 结论</a>
+  <a href="#s2">02 八条框架原文</a>
+  <a href="#s3">03 章节时间轴</a>
+  <a href="#s4">04 逐条拆解</a>
+  <a href="#s5">05 简历样例拆解</a>
+  <a href="#s6">06 字幕实采</a>
+  <a href="#s7">07 同作者文字版</a>
+  <a href="#s8">08 方法与局限</a>
+  <a href="#s9">09 自查清单</a>
+</nav>
+
+<section id="s1">
+  <h2><span class="num">01</span>先给结论</h2>
+  <p class="lead">这是一个"提法清楚、展开偏浅"的课堂实录。</p>
+  <div class="verdict">
+    <p class="tagline">他把简历问题归成 8 条：4 个"不要"防失分，4 个"要"抢分。这套切法本身是清晰的，可以直接当自查表用。</p>
+    <p><b>但视频只把前 4 条"不要"做成了章节</b>（引言 / 不要害怕 / 不要草率 / 不要粗心 / 不要敷衍 / 结语），后 4 条"要在"只停在提纲页上，平台切章没有单独覆盖。所以这份材料真正的密度在前半段，后半段偏格式与细节。</p>
+    <p><b>最值钱的不是这 8 句话，而是他现场打开的两份简历样例</b>——一份"自我评价 + 技术描述"，一份"项目描述 + 责任描述"。写法具体到"精通 / 熟练 / 熟悉"三层如何分配、开源框架要写"读过源码"、项目段要写清开发环境与架构版本。这两段是可以直接照抄结构的。</p>
+  </div>
+  <div class="box info">
+    <h4>一句话记住他的立场</h4>
+    <p>简历不是"记录你干过什么"，是"证明你能胜任这个岗位"。所以每一条内容都要能回答"这跟我招的这个人有什么关系"——写不出这层关系的内容，删掉。</p>
+  </div>
+</section>
+
+<section id="s2">
+  <h2><span class="num">02</span>八条框架（提纲页原文）</h2>
+  <p class="lead">视频里这张提纲页几乎全程挂在画面上，用的是同一张图，文字逐字如下。</p>
+  <div class="doc">
+    <p style="font-size:16px;font-weight:700;margin-bottom:14px">讲课前的几句心里话</p>
+    <p>1、不要害怕写简历<br>
+       2、不要草率写简历<br>
+       3、不要粗心写简历<br>
+       4、不要敷衍写简历<br>
+       5、要在简历中埋"陷阱"<br>
+       6、要在简历中扬"长处"<br>
+       7、要在简历中避"短处"<br>
+       8、要在简历中夸"优势"</p>
+    <p class="note">第 8 条右下角另有一句手写体批注："分别是呢"——即他要在正文里逐条解释这八条分别指什么。</p>
+  </div>
+  <ul class="tight">
+    <li><b>前四条是"减分项"</b>：怕写、草率、粗心、敷衍。这四条都不涉及才华，全是态度和流程问题——意味着它们在短期内容易改，改完立刻见效。</li>
+    <li><b>后四条是"加分项"</b>：埋陷阱（留钩子让面试官想问）、扬长处、避短处、夸优势。这才是真正的技术活，也是大多数人的短板。</li>
+  </ul>
+</section>
+
+<section id="s3">
+  <h2><span class="num">03</span>章节时间轴</h2>
+  <p class="lead">抖音播放器自带"章节要点"（AI 切章 + 摘要），以下章节名、时间点与摘要取自该面板。</p>
+  <div class="tl">
+    <div class="tl-item">
+      <div class="tl-time">00:00</div>
+      <div class="tl-title">引言</div>
+      <div class="tl-body">抛出 8 条提纲，交代"讲课前的几句心里话"。核心态度：简历烂不烂跟你的背景好坏没关系，跟你会不会描述有关系。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-time">00:12</div>
+      <div class="tl-title">不要害怕写简历</div>
+      <div class="tl-body">不要害怕写简历，要根据目标公司需求进行文字描述和美化，突出自己的技术栈。<br><span style="color:var(--muted);font-size:12.5px">现场打开样例 A（自我评价 / 技术描述）逐句点评。</span></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-time">01:59</div>
+      <div class="tl-title">不要草率写简历</div>
+      <div class="tl-body">不要草率写简历，要花时间琢磨和揣测，展示自己的长处，回答可能的技术问题。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-time">03:26</div>
+      <div class="tl-title">不要粗心写简历</div>
+      <div class="tl-body">不要粗心写简历，避免低级错误，如拼写错误、格式错误等。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-time">04:51</div>
+      <div class="tl-title">不要敷衍写简历</div>
+      <div class="tl-body">不要敷衍写简历，注意格式、字体、行间距等细节，展示良好态度。<br><span style="color:var(--muted);font-size:12.5px">这一段他翻到样例 B（项目描述 / 责任描述），点名"技术描述的字体是不是一样的"。</span></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-time">07:08</div>
+      <div class="tl-title">结语</div>
+      <div class="tl-body">平台给出的整片摘要：遵循这些原则，提高简历质量，增加面试机会。</div>
+    </div>
+  </div>
+  <div class="box warn">
+    <h4>注意章节覆盖的缺口</h4>
+    <p>8 条提纲里，第 5–8 条（埋陷阱 / 扬长处 / 避短处 / 夸优势）<b>没有对应的独立章节</b>。它们要么散落在前四章里带过，要么本就是留给"下一篇"讲的。所以别指望从这个视频里学到这四招的具体做法——它只给了名词。</p>
+  </div>
+</section>
+
+<section id="s4">
+  <h2><span class="num">04</span>逐条拆解</h2>
+  <p class="lead">每条给三段：他说的（有画面/字幕证据）· 实际意思 · 你能马上做的动作。</p>
+  <div class="grid">
+
+    <div class="card no">
+      <div class="idx">01 · 减分项</div>
+      <h3>不要害怕写简历</h3>
+      <p class="say">"定向地去描述你对应的一个技术栈"（字幕原话）。他反对的是"我背景一般所以随便写写"，主张按目标岗位反推该怎么写。</p>
+      <p class="act"><b>动作：</b>先抄下岗位 JD 里出现频次最高的 5 个技术词，再检查你的简历里这几个词有没有出现、有没有对应的项目能证明。</p>
+    </div>
+
+    <div class="card no">
+      <div class="idx">02 · 减分项</div>
+      <h3>不要草率写简历</h3>
+      <p class="say">"要花时间琢磨和揣测，展示自己的长处，回答可能的技术问题"（章节摘要）。草率的本质是没预演面试。</p>
+      <p class="act"><b>动作：</b>简历每写一条，先自问"面试官会顺着这条问什么"。答不上来的条目，要么补细节，要么删。</p>
+    </div>
+
+    <div class="card no">
+      <div class="idx">03 · 减分项</div>
+      <h3>不要粗心写简历</h3>
+      <p class="say">"避免低级错误，如拼写错误、格式错误等"（章节摘要）。技术岗的粗心会被直接类推成"代码也会粗心"。</p>
+      <p class="act"><b>动作：</b>技术名词大小写统一（Java 不是 java，MySQL 不是 mysql，Spring Boot 不是 springboot）；版本号统一写法。</p>
+    </div>
+
+    <div class="card no">
+      <div class="idx">04 · 减分项</div>
+      <h3>不要敷衍写简历</h3>
+      <p class="say">"注意格式、字体、行间距等细节"（章节摘要）。现场原话："你技术描述的字体是一样的吗"——他在样例上挑的就是字体不一致。</p>
+      <p class="act"><b>动作：</b>全文只用一种中文字体 + 一种英文字体；字号不超过 4 级；行距统一；右对齐不要用手打空格。</p>
+    </div>
+
+    <div class="card yes">
+      <div class="idx">05 · 加分项</div>
+      <h3>要在简历中埋"陷阱"</h3>
+      <p class="say">"陷阱"是反向说法：故意留一个你有把握被追问的点，把面试引到你准备好的战场。视频只给了名词，没展开。</p>
+      <p class="act"><b>动作：</b>挑 2–3 条你最有把握的技术点写成"可追问"的形态（例如写清用了什么方案、为什么不用另一个），并准备好三层追问的答案。</p>
+    </div>
+
+    <div class="card yes">
+      <div class="idx">06 · 加分项</div>
+      <h3>要在简历中扬"长处"</h3>
+      <p class="say">样例 A 的示范：长处写在最前面，且必须带"可验证的痕迹"——"对 spring boot、spring、mybatis 等开源框架均深度阅读过源码"。</p>
+      <p class="act"><b>动作：</b>长处 → 证据 → 结果，三段式写。只写"精通 XX"不算长处，写"读过源码 / 做过迁移 / 压过 QPS 具体数字"才算。</p>
+    </div>
+
+    <div class="card yes">
+      <div class="idx">07 · 加分项</div>
+      <h3>要在简历中避"短处"</h3>
+      <p class="say">现场字幕出现过"你不擅长点有哪些"——他的思路是承认有短板，但在版面上不给短板最好的位置（学校/专业弱就别放最前）。</p>
+      <p class="act"><b>动作：</b>把弱项从首屏移走，别主动加解释性文字。避≠造假：可以不写，不能编。</p>
+    </div>
+
+    <div class="card yes">
+      <div class="idx">08 · 加分项</div>
+      <h3>要在简历中夸"优势"</h3>
+      <p class="say">"夸"要落在可量化、可验证的地方，不是形容词堆叠。样例 A 用"4 年经验 / 2 年以上架构与重构 / 小团队管理"三个量级先把身位定住。</p>
+      <p class="act"><b>动作：</b>首屏三行内必须出现数字（年限、团队规模、性能指标、数据量）。形容词一律换成数字或事实。</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="s5">
+  <h2><span class="num">05</span>两份简历样例拆解</h2>
+  <p class="lead">这是全片信息密度最高的部分。他对着两份 Word 简历逐段讲，文字可读，我按原文抄下来并标出他在指的地方。</p>
+
+  <h3 style="font-size:15px;margin:24px 0 4px">样例 A：自我评价 + 技术描述</h3>
+  <div class="doc">
+    <div class="h">自我评价</div>
+    <p>4 年 Java 开发经验，其中 <span class="mk">2 年以上架构设计经验和重构经验</span>，基于知识图谱问答的小团队管理经验。将公司内部旧项目基于 <span class="mk">DDD 方法论（CQRS 模型）</span>进行拆分与重构，负责核心业务模块代码的编写。有极强的责任心和沟通能力，同时拥有良好的编码能力和扎实的技术功底，<span class="mk">对 spring boot、spring、mybatis 等开源框架均深度阅读过源码</span>。</p>
+    <div class="h">技术描述</div>
+    <p>精通 Java 核心，多年一线研发经验，具备良好的编码能力、并熟练应用设计模式；</p>
+    <p>精通面向对象编程并已构建厚实知识体系并灵活运用学习新的知识；</p>
+    <p>精通 Java 高并发编程，对 Java 的各种锁机制、线程池机制、AQS 都有深入理解，并在项目中熟练使用；</p>
+    <p><span class="mk">精通</span> Neo4j 图数据库，<span class="mk">熟练使用</span> Oracle、MySQL 等关系型数据库，<span class="mk">熟悉</span> Redis、Memcache 等非关系型数据库；</p>
+    <p class="note">↑ 最后一条是模板里最值得抄的：把技术按「精通 / 熟练 / 熟悉」三档分层，越往后写得越保守。这样面试官问你哪一项都能答得上，不会自己给自己挖坑。</p>
+  </div>
+  <ul class="tight">
+    <li><b>自我评价的写法</b>：年限 + 稀缺经验（架构 / 重构 / 团队）→ 一个具体的方法论落地（DDD + CQRS）→ 一条能被追问的深度证据（读过源码）。全程没有形容词堆砌，每一句都能被追问。</li>
+    <li><b>技术描述的写法</b>：分层声明掌握程度；把"了解"和"精通"明确分开。这既是诚实，也是风险控制——写"精通"就要扛住深问。</li>
+  </ul>
+
+  <h3 style="font-size:15px;margin:28px 0 4px">样例 B：项目段（项目描述 + 责任描述）</h3>
+  <div class="doc">
+    <div class="h">项目信息</div>
+    <p>项目名称：<span class="blur">××××</span>　项目职位：开发人员　项目时间：<span class="blur">××××</span></p>
+    <div class="h">项目描述</div>
+    <p>本系统用于 <span class="blur">××</span>公司承保、保全、理赔、打印、财务、续期等模块的数据，主要在承保组负责承保的业务流程，以及一些理赔业务和一部分打印相关的业务。该项目开发过程使用的是<b>敏捷开发模式</b>，主要内容为新产品开发、系统维护、产品功能优化以及新的模块功能开发；本项目使用 <b>SSM 框架</b>开发，数据库使用 <b>Oracle</b>。</p>
+    <div class="h">责任描述</div>
+    <p>主要负责承保业务的功能，包括产品定义、产品流程。其中产品流程包含投保规则、核保规则、人工核保的开发、签单等业务功能的开发。</p>
+    <div class="h">公司 / 项目一</div>
+    <p>公司名称：<span class="blur">××××</span>　职位名称：Java 开发工程师　在职时间：<span class="blur">××</span>　税前月薪：<span class="blur">××</span></p>
+    <p><b>开发环境：</b>Eclipse + Tomcat7.0 + Jdk1.8 + Oracle；SVN + Maven + CentOS6.5</p>
+    <p><b>软件架构：</b>Spring MVC + Spring + Spring Data +（JPA + hibernate）（兼容主流数据库以及各种中间件）</p>
+    <p><b>开发时间 / 开发周期：</b>5 个月</p>
+    <p><b>项目描述：</b>……于计算机和互联网技术，采用了平台设计思维，通过平台将参与职称评审、同行评议的不同角色衔接在一起，实现信息数据共享、流转，广泛覆盖代表上传、代表推选、专家分配、专家评议等评议流程……</p>
+  </div>
+  <ul class="tight">
+    <li><b>他挑的问题点在格式</b>：同一份简历里"技术描述"这几个小标题的字体/字号不一致（原话："你简技术描述的字体是一样的吗"）。这是第 4 条"不要敷衍"的实证。</li>
+    <li><b>项目段的正确结构</b>：项目描述讲"系统是什么、你负责哪块"，责任描述讲"你具体做了什么模块、做到什么程度"。两段职责不重叠，这一点样例 B 是达标的。</li>
+    <li><b>开发环境写全版本号</b>：Tomcat7.0 / Jdk1.8 / CentOS6.5——不是炫技，是让面试官能顺着问"为什么用 1.8"。这正是第 5 条"埋陷阱"的操作方式。</li>
+  </ul>
+</section>
+
+<section id="s6">
+  <h2><span class="num">06</span>字幕实采（证据表）</h2>
+  <p class="lead">画面底部有自动字幕。以下是抽样截帧抓到的原句，时间点为近似值（±20 秒），仅作证据，不构成逐字稿。</p>
+  <table>
+    <thead><tr><th style="width:90px">时间（约）</th><th>字幕原句</th><th style="width:150px">所在段落</th></tr></thead>
+    <tbody>
+      <tr><td class="t">00:20</td><td>"其实对于简历……和背景有多么糟糕"</td><td>引言</td></tr>
+      <tr><td class="t">00:30</td><td>"只能用一些朴实无华的语言把你"</td><td>不要害怕</td></tr>
+      <tr><td class="t">00:50</td><td>"定向的去描述你对应的一个技术栈"</td><td>不要害怕</td></tr>
+      <tr><td class="t">01:10</td><td>"它需要的技术或者需要"</td><td>不要害怕</td></tr>
+      <tr><td class="t">01:30</td><td>"怎么进行这些微服务的治理的"</td><td>不要害怕（举例）</td></tr>
+      <tr><td class="t">01:50</td><td>"什么叫进行设计呢"</td><td>不要害怕（举例）</td></tr>
+      <tr><td class="t">02:10</td><td>"我每个地方抽抽一点"</td><td>不要草率</td></tr>
+      <tr><td class="t">02:36</td><td>"你不擅长点有哪些"</td><td>不要草率（讲短处）</td></tr>
+      <tr><td class="t">06:45</td><td>"拿到我们的简历模板之后好了"</td><td>不要敷衍</td></tr>
+      <tr><td class="t">05:10</td><td>"你简技术描述的字体是一样的吗"</td><td>不要敷衍</td></tr>
+      <tr><td class="t">05:40</td><td>"我技术表述没问题"</td><td>不要敷衍</td></tr>
+      <tr><td class="t">06:10</td><td>"好吧所以大家一定要注意了"</td><td>不要敷衍</td></tr>
+      <tr><td class="t">06:30</td><td>"我就不在乎它"</td><td>不要敷衍（讲项目段）</td></tr>
+    </tbody>
+  </table>
+  <div class="box warn">
+    <h4>别把这些当原话引用</h4>
+    <p>字幕是机器自动生成的，断句不完整（"你简技术描述的字体"应为"你简历技术描述的字体"）。我保留了断句原样，是为了让你知道证据的可信度在哪，而不是让你照抄。</p>
+  </div>
+</section>
+
+<section id="s7">
+  <h2><span class="num">07</span>同主题文字版（旁证，非本视频）</h2>
+  <p class="lead">搜到一篇牛客网帖，署名"涛哥"，自述"曾任某互联网大厂技术总监，十年面试过 500 人"，主张与本视频高度重合。<b>是否为同一人未证实</b>，仅作旁证，不能当视频内容用。</p>
+  <div class="doc">
+    <p><b>他的原话主张（摘自该帖）：</b></p>
+    <p>· "至少一半同学简历是不及格的。"<br>
+       · "求职岗位都不写——不写岗位我哪有时间想你适合什么岗位。"<br>
+       · "模板不要花里胡哨……与常人阅读习惯不符、审美不符的一律要换掉。"<br>
+       · "简历是证明自己优秀，不是告诉别人你做了什么事。"<br>
+       · "要会扬长避短……学校不行还要把教育背景放到最前面，这不是给自己挖坑吗？"<br>
+       · "包装是必须的但不能造假……造假的简历自己都不自信，后面面试会容易露馅。"<br>
+       · "高分简历优化好后，一定要围绕简历做横纵向扩展……面试大多数时间都是围绕简历展开的。"</p>
+    <p class="note">这七条与本视频的第 3、4、6、7 条一一对应，方向完全一致。可以用来补足视频里没展开的部分，但引用时必须标明是同作者文字版、不是视频原话。</p>
+  </div>
+  <p class="src">来源：<a href="https://ac.nowcoder.com/discuss/661330718710038528" target="_blank" rel="noopener">牛客网《校招不会包装简历，千万别这么老实》</a></p>
+</section>
+
+<section id="s8">
+  <h2><span class="num">08</span>方法与局限（先说清楚）</h2>
+  <div class="box warn">
+    <h4>这不是逐字稿，原因如下</h4>
+    <ul>
+      <li><b>抖音音轨拿不到。</b>yt-dlp 最新版（2026.10.26）配合 Chrome 登录态 cookies 仍返回 <code>HTTP 403</code>，报错要求 <code>s_v_web_id</code>；实测该 cookie 存在于 Chrome Profile 2 中，说明拦截来自服务端 <code>a_bogus</code> 签名校验，不是登录态问题。抖音自定义播放器也不提供视频直链（右键菜单只有"清屏/评论/赞/进主页/分享"，无"复制视频地址"）。</li>
+      <li><b>所以无法做语音转录。</b>不带音轨就无法得到讲解原文。</li>
+      <li><b>画面基本是一张固定的提纲页。</b>全片 7 分半，主画面几乎不变，内容全在口述里，真正切换的画面只有两份简历样例。</li>
+    </ul>
+    <p style="margin-top:10px">本文档的内容来源因此只有三类：① 提纲页原文（逐字可读，最可靠）；② 抖音播放器"章节要点"面板的 AI 切章与摘要（平台生成，可靠但很短）；③ 截帧抓到的自动字幕片段（准确但不连续）。</p>
+  </div>
+  <table>
+    <thead><tr><th style="width:130px">来源</th><th>可靠度</th><th>用在哪</th></tr></thead>
+    <tbody>
+      <tr><td>提纲页画面</td><td>高（逐字）</td><td>第 2 节八条框架、第 5 节样例原文</td></tr>
+      <tr><td>简历样例画面</td><td>高（逐字，部分字段被马赛克）</td><td>第 5 节全部</td></tr>
+      <tr><td>章节要点面板</td><td>中高（AI 摘要，非原话）</td><td>第 3 节时间轴、第 4 节"他说的"</td></tr>
+      <tr><td>自动字幕截帧</td><td>中（断句不全，时间近似）</td><td>第 6 节证据表</td></tr>
+      <tr><td>牛客同主题帖</td><td>低（同人未证实）</td><td>第 7 节旁证，已隔离</td></tr>
+    </tbody>
+  </table>
+  <div class="box ok">
+    <h4>另外记一笔：环境变动</h4>
+    <p>排查过程中我把 venv 里的 yt-dlp 从 2026.08.19 升到 2026.10.26，升级时旧包一度损坏（site-packages 残留 <code>~t-dlp</code>），已强制重装修复，现在 <code>python -m yt_dlp --version</code> 正常返回 2026.10.26。入口从 <code>bin/yt-dlp</code> 改为 <code>python -m yt_dlp</code>。</p>
+  </div>
+</section>
+
+<section id="s9">
+  <h2><span class="num">09</span>拿去做事：9 项自查清单</h2>
+  <p class="lead">按他的框架翻译成能逐项打勾的动作。全部打完再投。</p>
+  <table>
+    <thead><tr><th style="width:44px">#</th><th>检查项</th><th style="width:110px">对应原则</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>JD 里最高频的 5 个技术词，简历中全部出现且有项目佐证</td><td>不要害怕</td></tr>
+      <tr><td>2</td><td>每条经历都能自问"面试官会追问什么"，且我答得上</td><td>不要草率</td></tr>
+      <tr><td>3</td><td>技术名词大小写、版本号写法全篇统一</td><td>不要粗心</td></tr>
+      <tr><td>4</td><td>全篇字体 ≤2 种、字号 ≤4 级、行距统一、无手打空格对齐</td><td>不要敷衍</td></tr>
+      <tr><td>5</td><td>有 2–3 个"故意留给面试官追问"的技术点，且已备好三层答案</td><td>埋陷阱</td></tr>
+      <tr><td>6</td><td>长处写成了"能力 → 证据 → 结果"，不是形容词</td><td>扬长处</td></tr>
+      <tr><td>7</td><td>弱项不在首屏，也没主动写解释性文字；全程不编造</td><td>避短处</td></tr>
+      <tr><td>8</td><td>首屏三行内出现至少 3 个数字（年限/规模/性能/数据量）</td><td>夸优势</td></tr>
+      <tr><td>9</td><td>技术按"精通 / 熟练 / 熟悉"三档分层，没有全篇"精通"</td><td>样例 A</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<footer>
+  整理时间 2026-11-19 · 来源：抖音 @码士集团–涛哥–金牌讲师《简历我来教你写！简历四要原则》（2026-11-05 发布，07:33）<br>
+  本文档为内容归档，非逐字稿。文中"章节摘要"来自抖音平台 AI 切章，"字幕原句"为截帧采样，均已在正文标注。
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('nav.toc a').forEach(function(a){
+  a.addEventListener('click', function(e){
+    var t = document.querySelector(a.getAttribute('href'));
+    if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth', block:'start'}); }
+  });
+});
+</script>
+</body>
+</html>

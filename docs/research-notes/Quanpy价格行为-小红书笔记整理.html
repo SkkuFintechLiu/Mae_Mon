@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quanpy价格行为 · 小红书笔记完整整理 v2</title>
+<style>
+:root{
+  --bg:#f5f7fa;--card:#fff;--ink:#1c2331;--ink2:#3c475c;--muted:#6b7689;
+  --line:#e2e7f0;--accent:#24558f;--soft:#eaf2fb;--red:#c0392b;--red-bg:#fdeceb;
+  --green:#0f7b52;--green-bg:#e6f5ee;--amber:#9c6710;--amber-bg:#fbf1dd;
+  --shadow:0 1px 2px rgba(22,35,60,.04),0 6px 18px rgba(22,35,60,.05);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px 70px}
+header.hero{background:linear-gradient(160deg,#eaf1fa,#f5f7fa 72%);border-bottom:1px solid var(--line);padding:40px 0 26px;margin-bottom:22px}
+h1{font-size:29px;margin:0 0 6px;letter-spacing:-.5px}
+.ver{font-size:12px;color:var(--accent);background:var(--soft);padding:2px 9px;border-radius:12px;vertical-align:middle;margin-left:8px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:12px;box-shadow:var(--shadow)}
+.box.acc{border-left:4px solid var(--accent)}
+.box.fix{border-left:4px solid var(--red);background:var(--red-bg);border-color:#f3c9c4;color:#7d2420}
+.box.fix b{color:#7d2420}
+.box p{margin:5px 0;font-size:14px;color:var(--ink2)}
+.box.fix p{color:#7d2420}
+.box b{color:var(--accent)}
+nav{position:sticky;top:0;z-index:20;background:rgba(245,247,250,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:22px}
+nav .wrap{display:flex;gap:5px;flex-wrap:wrap}
+nav a{color:var(--ink2);text-decoration:none;font-size:12.5px;padding:5px 9px;border-radius:6px;white-space:nowrap}
+nav a:hover{background:var(--soft);color:var(--accent)}
+h2{font-size:21px;margin:38px 0 5px;letter-spacing:-.3px}
+h2 .n{color:var(--accent);font-size:14px;margin-right:8px}
+.lead{color:var(--muted);font-size:13.5px;margin:0 0 16px}
+table{width:100%;border-collapse:collapse;font-size:13.2px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-size:12px;background:#fafbfd;font-weight:600}
+tr:last-child td{border-bottom:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:15px 17px;box-shadow:var(--shadow)}
+.item h3{font-size:14.5px;margin:0 0 8px}
+.item p{margin:5px 0;font-size:13px;color:var(--ink2)}
+.item .foot{font-size:11.5px;color:var(--muted);margin-top:9px;padding-top:8px;border-top:1px dashed var(--line)}
+.quote{background:#f7f9fc;border-left:3px solid var(--accent);padding:8px 11px;margin:8px 0;font-size:12.8px;color:var(--ink2);border-radius:0 6px 6px 0}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:20px;white-space:nowrap;vertical-align:middle}
+.t-A{color:var(--green);background:var(--green-bg)}.t-B{color:var(--accent);background:var(--soft)}
+.t-C{color:var(--amber);background:var(--amber-bg)}.t-X{color:var(--red);background:var(--red-bg)}
+.chapters{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ch{font-size:11.5px;padding:3px 9px;background:var(--soft);color:var(--accent);border-radius:5px}
+.ch.dim{background:#f0f2f6;color:var(--muted)}
+.ch.hot{background:var(--green-bg);color:var(--green)}
+ul.clean{margin:8px 0 0;padding-left:18px;color:var(--ink2);font-size:13.5px}
+ul.clean li{margin-bottom:7px}
+.kbd{font-size:11px;background:#eef1f5;border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--muted)}
+a.src{color:var(--accent);text-decoration:none;word-break:break-all}
+a.src:hover{text-decoration:underline}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.ctrl button{font:inherit;font-size:12.5px;padding:5px 13px;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:18px;cursor:pointer}
+.ctrl button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+@media(max-width:640px){h1{font-size:23px}.grid{grid-template-columns:1fr}.wrap{padding:0 14px 60px}table{font-size:12px}th,td{padding:7px 6px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<h1>Quanpy价格行为 · 小红书笔记完整整理<span class="ver">v2 · 修正版</span></h1>
+<div class="sub">整理 2026-11-18 ｜ 小红书号 172637354 ｜ 天津 ｜ 3542 粉丝 / 88 关注 / 8609 获赞收藏 ｜ 资深程序员 · 从零学习量化交易 · PriceAction量化</div>
+<div class="box fix">
+<p><b>先纠正上一版的错误定性。</b>上一版写"学习记录型账号、几乎无原创观点"——这是错的。这次实读 19 张卡片 / 20 篇笔记（含两篇置顶视频的全文正文）后发现：他有<b>稳定的原创观点层</b>，集中在三块：①对自己交易行为的反思（"无脑加仓、无脑反手、越做越上头"）；②纪律原则（"只做熟悉的形态，看不懂的不要做"）；③明确的下一步路线（手工交易+写量化代码，打磨"区间突破"和"急速回调"两把锤子）。</p>
+<p><b>上一版还说"置顶视频未转写"——这次拿到了两篇视频笔记的全文正文</b>（小红书视频笔记的文字说明是 DOM 可读的，之前误判为只能逐帧）。这是判断他真实水平和意图最关键的一手材料。</p>
+</div>
+<div class="box acc">
+<p><b>但定性"主体是 Brooks 摘记"仍然成立。</b>60+ 篇笔记里，波段逐章、阿布编号笔记、学委笔记 1–8 都是转述 Brooks/学委的内容；"他的观点"主要藏在置顶总结、读图练习的自我评价、以及评论区回复里。<b>正确用法：把摘记当章节定位器，把自述当交易心理样本，别把两者混成"他的交易系统"。</b></p>
+</div>
+<div class="box">
+<p><b>v2 相比 v1 的补齐：</b>目录从"至少40篇"变成 <b>60 篇可核验条目</b>（含 note_id 与有效链接）；实读从 4 篇增到 <b>19 张卡片（20 篇）</b>；新增"本人观点原话""学习源流""可判定数值锚点"三节；修正定性错误；新增 v1→v2 变更清单。</p>
+<p style="font-size:12.5px;color:var(--muted);margin-bottom:0"><b>获取方式：</b>yt-dlp 不支持小红书；短链跳登录墙，搜索引擎零收录；靠你本机 Chrome 登录态读取。中途 JS 注入失败、触发过软限流，已停止高频访问。图片轮播笔记每篇 8–16 张图，本轮读首页大纲页；波段纯文字笔记全文可读。</p>
+</div>
+</div></header>
+
+<nav><div class="wrap">
+<a href="#s1">本人观点</a><a href="#s2">源流与路线</a><a href="#s3">实读19卡</a>
+<a href="#s4">可判定锚点</a><a href="#s5">完整目录60篇</a><a href="#s6">项目对照</a><a href="#s7">怎么取用</a><a href="#s8">v1勘误与来源</a>
+</div></nav>
+
+<div class="wrap">
+
+<h2 id="s1"><span class="n">01</span>他本人的观点（原话为主）</h2>
+<p class="lead">这是上一版缺失的部分。全部来自他写的正文或评论区回复，不是 Brooks 的内容。按主题归类。</p>
+
+<div class="grid">
+<div class="item"><h3>① 交易心理：反复出现的"上头"主题 <span class="tag t-A">一手原话</span></h3>
+<div class="quote">"刚开始种田，比较谨慎，盈利还不错。做着做着容易上头，尤其是无脑加仓，无脑反手。心态是交易最大的敌人。"</div>
+<div class="quote">"做单真的容易上头。最近总是拿着手机，时不时的看一眼市场走势，希望不经意间就能抓住一个好的入场机会。结果是不断地盲目入场，没有严格遵守交易策略，越做越上头。"</div>
+<p>两篇相隔约 2 周（09-15 置顶总结、10-03 读图练习13）都在讲同一件事：明知规则却不执行。这不是理论判断，是自我披露的交易行为记录。</p>
+<div class="foot">来源：置顶波段完结篇 / 读图练习13-GC 10.2</div></div>
+
+<div class="item"><h3>② 纪律原则："只做熟悉的形态" <span class="tag t-A">一手原话</span></h3>
+<div class="quote">"现在慢慢做，只做自己熟悉的形态，看不懂的不要做。交易是一门严肃的事情，不要插空看两眼走势，然后莫名其妙的入场。"</div>
+<p>与①是同一个问题的正面表述。可操作化为三条排除规则：非熟悉形态不做 / 看不懂不做 / 非计划性看盘不入场。注意：他没给出"熟悉形态"的客观清单。</p>
+<div class="foot">来源：置顶波段完结篇（09-15）</div></div>
+
+<div class="item"><h3>③ 学习计划与自我评估 <span class="tag t-A">一手原话</span></h3>
+<div class="quote">"从今年5月底开始计划啃书，到昨天10月20日全部啃完，共花费5个月的时间，详细读图107张，整理笔记48523字（全书共46万字）。"</div>
+<div class="quote">"第一遍读完这本书，感觉只读懂了60%吧，有很多的细节可能遗漏，需要再仔细思考，或者理解不准确需要修改。不过怎样，也算是一个小小的里程碑。"</div>
+<p>罕见的自我量化：107 张图 / 48523 字 / "读懂60%"。46 万字原书压缩成 4.85 万字笔记（约 10.5%），他自评理解度 60%——这个诚实度在财经内容博主里少见。</p>
+<div class="foot">来源：置顶趋势完结篇（03-31，187赞167藏）</div></div>
+
+<div class="item"><h3>④ 下一步策略：两把锤子 <span class="tag t-A">一手原话</span></h3>
+<div class="quote">"我会以看阿布的视频为主，然后手工交易，同时编写量化代码，实现区间突破和急速回调两个策略，细致打磨这两把锤子。"</div>
+<div class="quote">"从现在开始实践，整理书里提到的策略，实现为代码，优化回测，然后跑实盘。"</div>
+<p>明确的路线：手工交易 + 量化实现，目标策略只有两个——<b>区间突破</b>、<b>急速回调</b>。这跟他近期的"学委笔记-突破专题 1–7"（真突破/假突破/突破回测/第二段陷阱/惊喜K线）高度一致：他在集中攻突破这一个主题。</p>
+<div class="foot">来源：置顶两篇完结篇</div></div>
+
+<div class="item"><h3>⑤ 对"书 vs 视频"的方法论判断 <span class="tag t-A">一手原话</span></h3>
+<div class="quote">"看书和看视频的重点完全不一样，阿布在讲图表的时候，会分析各种可能性，这些是实盘中最重要。市场有很多可能性，只是概率不同。计算分析完全合理，市场走向相反的方向，那么不要大惊小怪，接受市场的可能性。市场永远是正确的。"</div>
+<p>这是他最接近"交易哲学"的一段：接受概率分布、不因反向结果否定分析。与 Brooks 的"任何交易都有 40% 不如预期"（第29章摘记）内在一致。</p>
+<div class="foot">来源：阿布笔记-41A（10-10，30赞26藏）</div></div>
+
+<div class="item"><h3>⑥ 复盘训练法：最小资金 1 美金止损 <span class="tag t-A">一手原话</span></h3>
+<div class="quote">"看学委的视频，提到了一个网友用最少的资金练习交易，每次止损严格控制在1美金。严格遵守交易策略，不断完善规则。这个方法挺好的，后面也打算用这种方法。就算只有100美金，也可以练习上百次交易。重要的是心态，和对规则的严格执行力。"</div>
+<p>他想用小额高频复盘替代"看手机随手入场"。<b>注意与项目小资金结论的张力</b>：你已实证 1 万元本金受最低佣金 5 元/边约束、r≥3% 与惯例 r≤1% 数学上无解；他的"100 美金练上百次"是训练方法（真实小额期货），不是 A 股可执行方案。</p>
+<div class="foot">来源：读图练习13-GC 10.2（10-03，54赞39藏）</div></div>
+
+<div class="item"><h3>⑦ 学习顺序（评论区答复） <span class="tag t-A">一手原话</span></h3>
+<div class="quote">问："请问新手的学习顺序应该是怎样的呀？直接看阿布原版，还是学委，还是太姬的视频呢" 答："我的顺序是，啃书，学委视频，然后阿布原版。"</div>
+<p>他给新手的建议：先啃书建立框架 → 再看学委视频（中文讲解）→ 最后回看阿布原版。但他自己的置顶总结里又说"后面还要继续学习，看视频（阿布，学委，太姬，rose）"——即书→视频→再回书的多轮循环，不是单向线性。</p>
+<div class="foot">来源：学委笔记-1 评论区（10-01）</div></div>
+
+<div class="item"><h3>⑧ 对推荐博主的判断 <span class="tag t-A">一手原话</span></h3>
+<div class="quote">"有群友推荐了z神，关注了一下。看完两期视频之后，真的是理论+实践结合的牛人。以前看书看视频都是知识点，但他会只讲一两个点，然后其他的知识点在复盘这一分析的每一根K线的时候，串起来，告诉你整体应该怎么应用。"</div>
+<div class="quote">读者："感觉z比学委厉害" 他："我觉得学委更厉害，学委在视频里说过…"</div>
+<p>他的评价体系：<b>能否在实盘复盘里把知识点串成整体</b>。推荐 z说交易，但公开表示学委更强——说明他的核心方法论来源是学委的"逐K复盘串联"。</p>
+<div class="foot">来源：PA博主推荐-z说交易（10-15，141赞140藏16评）</div></div>
+</div>
+
+<h2 id="s2"><span class="n">02</span>体系源流与学习路线</h2>
+<p class="lead">把他的自述、评论、置顶笔记按时间拼起来，得到一条清晰的路径。这比"观点"更能解释他为什么这么想。</p>
+<div class="box"><table>
+<tr><th style="width:120px">时间</th><th>阶段</th><th>证据</th></tr>
+<tr><td><b>2025-02</b></td><td>起点：大龄程序员转量化。Deepseek 给四阶段路线（金融市场基础→策略开发→回测→实盘），268赞441收藏是全账号最高。</td><td>笔记正文原话："Python 相关基础还可以，缺的是金融量化基础知识。计划用三到六个月的时间…新开一个账号作为学习记录，也作为自我监督。"</td></tr>
+<tr><td><b>2025-05→10</b></td><td>啃第一本书：5 个月、107 张图、48523 字笔记。同期开实体店（"现在实体店真的不好做"）、做 lucid 爆过一个号。</td><td>置顶趋势完结篇 / 置顶波段完结篇</td></tr>
+<tr><td><b>2025-09→10</b></td><td>学委笔记 1–8 集中产出（09-20 顺势交易与信号K → 09-26 真假突破 → 09-28 第二段/回测 → 09-29 惊喜K → 10-04 市场周期）。明确学习顺序：啃书→学委→阿布原版。</td><td>学委系列正文 + 评论区</td></tr>
+<tr><td><b>2025-10→2026-03</b></td><td>波段逐章笔记（第15–32章 + 交易区间前言），带原书页码索引。第一本完成总结发布于 03-31。</td><td>波段笔记系列 + 置顶趋势篇</td></tr>
+<tr><td><b>2026-05→09</b></td><td>啃第二本书，9 月完成（比第一本慢）。期间开始手工交易，经历"上头→无脑加仓亏损→回归纪律"。</td><td>置顶波段完结篇（09-15）</td></tr>
+<tr><td><b>2026-09→11</b></td><td>转向：读图练习 7–13（GC/ES）、PA 每日复盘、阿布编号笔记 17/41A/43、推荐 z说交易、MGC 视频复盘。同时手工交易 + 编写量化代码，目标策略：区间突破 / 急速回调。</td><td>近期笔记群</td></tr>
+</table></div>
+<div class="box">
+<p><b>源流图：</b>Al Brooks 原书（趋势/波段/高级趋势）→ 学委（中文视频，他认为"更厉害"，逐K复盘串联法）→ z说交易（理论+实践，单点深入）→ 太姬 / rose（补充观看）。<b>方法闭环：</b>读书 → 看视频 → 做笔记 → 读图练习 → 复盘 → 规则化 → 写代码 → 回测 → 实盘。他现在卡在"规则化→写代码"这一步。</p>
+<p style="margin-bottom:0;font-size:12.8px;color:var(--muted)">注：原书第 3 本《高级反转技术分析》他说"暂时先不看了"。</p>
+</div>
+
+<h2 id="s3"><span class="n">03</span>19 张实读卡片（20 篇笔记）</h2>
+<p class="lead">按证据强度排列：A=本轮截图实读、含正文原话；B=图片轮播首页大纲；C=上一版实读、本轮沿用。点标签筛选。</p>
+<div class="ctrl"><button class="on" data-f="all">全部 19</button><button data-f="A">A 全文实读</button><button data-f="B">B 大纲实读</button><button data-f="C">C 沿用上一版</button></div>
+<div class="grid" id="cards">
+
+<div class="item" data-g="A"><h3>置顶① 阿布-高级趋势 完结 <span class="tag t-A">A</span></h3>
+<p>视频笔记但正文全文可读。5个月读107张图、48523字笔记、"只读懂60%"、后续看视频（阿布/学委/太姬/rose）+继续看书。路线图：整理策略→实现代码→优化回测→跑实盘。</p>
+<div class="foot">03-31 编辑 · 187赞 167藏 12评 · note 68f6f76c…</div></div>
+
+<div class="item" data-g="A"><h3>置顶② 阿布-高级波段 完结 <span class="tag t-A">A</span></h3>
+<p>"种田盈利→上头→无脑加仓反手→心态是最大敌人"；"只做熟悉形态，看不懂不做"；"交易是严肃的事，不要插空看两眼走势就入场"；"手工交易+写代码，实现区间突破和急速回调两策略"；2025-05 起学、2026-09 完成第二本。</p>
+<div class="foot">09-15 编辑 · 12赞 9藏 · note 6aa8a96e…</div></div>
+
+<div class="item" data-g="A"><h3>PA博主推荐-z说交易 <span class="tag t-A">A</span></h3>
+<p>推荐理由：理论+实践结合，"只讲一两个点，然后在复盘分析每一根K线时把其他知识点串起来，告诉你整体怎么应用"。评论区公开说"我觉得学委更厉害"。16 评是互动最密的笔记之一。</p>
+<div class="foot">10-15 · 141赞 140藏 16评 · note 6ad03aba…</div></div>
+
+<div class="item" data-g="A"><h3>读图练习13-GC 10.2 <span class="tag t-A">A</span></h3>
+<p>自我批评"越做越上头、盲目入场"；采纳网友的 100 美金 / 每次止损 1 美金 / 上百次交易练习法；结论"重要的是心态和对规则的严格执行力"。读者评"这复盘厉害"。</p>
+<div class="foot">10-03 编辑 · 54赞 39藏 2评 · note 6ac10e1d…</div></div>
+
+<div class="item" data-g="A"><h3>波段-第29章 保护性止损 <span class="tag t-A">A</span></h3>
+<p>纯文字摘记带原书页码【431-1】–【431-3】。60%确定性/40%不如预期需计划；两类止损（资金管理止损 vs 价格行为止损）；"重要的是在市场中设置止损订单，而不是在脑子里"；小额刮头皮不允许回调、趋势通道允许小幅回调；区间日上行通道止损设在最近波段低点下方。</p>
+<div class="foot">17赞 21藏 · note 6a9ec867…</div></div>
+
+<div class="item" data-g="A"><h3>波段-第32章 被套或踏空 <span class="tag t-A">A</span></h3>
+<p>纯文字摘记带页码【470-1】【471-3】【471-4】【472-3】。止损常与对冲/部分止盈/分批建仓有关，多数与5分钟图不相干；急速下挫形成更低高点与第二段下跌至均线；"做多前等先突破后回调"；连续5根上涨K后低1卖空常失败，多头会在K线低点买入。</p>
+<div class="foot">09-13 · 10赞 10藏 · note 6aa669d5…</div></div>
+
+<div class="item" data-g="B"><h3>学委笔记-1 顺势交易：回调&数K <span class="tag t-B">B</span></h3>
+<p>PPT大纲：回调/反弹定义（高点抬高、更低低点跌破前K最低点）；回调提供高胜率入场、"赚大趋势逆小趋势"；稳重回调=隐藏回调（长上影/小阴/十字星在短周期是回调）；深度回调80%反转尝试失败；形成原理=机构清仓导致回调。正文原话强调"细节决定入场离场止损止盈和仓位管理"。</p>
+<div class="foot">09-20 · 31赞 47藏 4评 · note 6aaf590e…</div></div>
+
+<div class="item" data-g="B"><h3>学委笔记-2 信号K线&入场 <span class="tag t-B">B</span></h3>
+<p>趋势K（实体大影线小、收盘在高/低位）vs 震荡K（实体小影线大、无方向）；"50%回调，等待信号K线生效，最高点上方1 tick 止损买单入场"；信号K生效后止损上移。附两个 YouTube 源链接（学委08A–08D）。</p>
+<div class="foot">09-20 · 20赞 17藏 · note 6aaf9ea6…</div></div>
+
+<div class="item" data-g="B"><h3>学委笔记-3 假突破 <span class="tag t-B">B</span></h3>
+<p>AL Brooks 80-20 规则："市场具有惯性，80%尝试突破会失败、80%尝试反转会失败，反转也是一种突破。"大阴线向下追跌/大阳线向上追涨都易失败；只是区间突破、处于趋势末尾；上涨日三推第三推要小心；抛物线下跌=耗竭性抛售高潮，可能反转。</p>
+<div class="foot">09-26 · 5赞 7藏 · note 6ab744ec…</div></div>
+
+<div class="item" data-g="B"><h3>学委笔记-4 真突破 <span class="tag t-B">B</span></h3>
+<p>PPT大纲：突破需要跟随和确认；反转 or 仅仅是回调；真突破的特征；成功的突破有第二段；Measured Move 测量目标位。配图含 A 股 ETF 走势案例。</p>
+<div class="foot">09-26 · 17赞 16藏 · note 6ab74560…</div></div>
+
+<div class="item" data-g="B"><h3>学委笔记-5 第二段陷阱 <span class="tag t-B">B</span></h3>
+<p>PPT大纲：突破(3) 2nd leg 第二段；小概率事件 & 惊喜K线；突破通常会有第二段行情；震荡区间内的第二段陷阱。</p>
+<div class="foot">09-28 · 9赞 8藏 · note 6ab937d9…</div></div>
+
+<div class="item" data-g="B"><h3>学委笔记-6 突破回测 <span class="tag t-B">B</span></h3>
+<p>PPT大纲：如何理解突破回测；为什么支撑阻力会互换；一定要回测吗；突破回测的几种入场方式。配 Brooks 原书英文表格（15A Breakouts: What is a breakout? / 80% run fails / Failed BO, need resumption or reversal?）。</p>
+<div class="foot">编辑09-28 · 5赞 3藏 · note 6aba1b74…</div></div>
+
+<div class="item" data-g="B"><h3>学委笔记-7 惊喜K线 <span class="tag t-B">B</span></h3>
+<p>Surprise Bars：突然改变市场周期；小概率事件引发第二段行情；新手易犯的错误；强趋势中的小反转。读者评论："我持仓的时候是gift bar，我没持仓的时候是surprise bar"。页尾标"- THE END -"，是系列收官。</p>
+<div class="foot">09-29 · 10赞 9藏 1评 · note 6abb61da…</div></div>
+
+<div class="item" data-g="B"><h3>学委笔记-8 市场周期 <span class="tag t-B">B</span></h3>
+<p>Market Cycle 四阶段：突破（强趋势）/ 窄通道（强趋势）/ 宽通道（弱趋势）/ 震荡区间。16 张图，本轮读首页大纲。</p>
+<div class="foot">10-04 · 17赞 12藏 · note 6ac23244…</div></div>
+
+<div class="item" data-g="B"><h3>阿布笔记-43 如何交易窄上涨通道 <span class="tag t-B">B</span></h3>
+<p>7条判据：回调幅度&lt;刮头皮利润2-3倍 / &lt;均线长度2倍 / 为上涨波段1/3到1/2 / 与突破点间无缺口 / 无连续阴线且实体小 / 窄K线1-3根 / 空头难赚钱只顺势做多。原话："环境远远大于形态。"配原书英文 Tight Channels 表格。</p>
+<div class="foot">10-26 · 18赞 12藏 · note 6adef8fd…</div></div>
+
+<div class="item" data-g="B"><h3>阿布笔记-41A 如何交易突破行情 <span class="tag t-B">B</span></h3>
+<p>强多头突破：阳线实体大、收盘接近高位、好的跟随、连续强大多头K。市价买入5触发（前K高/低点、强势空头K收盘、前高上方突破单等）。止损在突破起涨点下方或整个上涨趋势起涨点下方；止损上移与左右市场行情有关、与入场点无关。原话："市场永远是正确的。"</p>
+<div class="foot">10-10 · 30赞 26藏 1评 · note 6ac9a432…</div></div>
+
+<div class="item" data-g="C"><h3>波段-第26章 交易需要两个理由 <span class="tag t-C">C</span></h3>
+<p>沿用上一版实读：任何两个理由都行；入场后遵循盈利目标+保护性止损。清单含信号K/双K反转/双内包II/突破前高低/旗形突破/支撑阻力测试/弱势高1高2/对决线/任何失败。强劲趋势时每轮回调都入场（高潮与最终旗形除外）。带页码【398-1】–【398-4】。</p>
+<div class="foot">note 6a38bc77… · 图文</div></div>
+
+<div class="item" data-g="C"><h3>E0V1E 策略 / Deepseek 学习路线 <span class="tag t-C">C</span></h3>
+<p>沿用上一版实读。E0V1E：RSI+MA15+CCI 入场、fastk/cci_loss/ma120 出场（58赞103藏）——指标型，与项目系统一排他条款冲突。Deepseek 路线：2025-02 四阶段计划，268赞441藏全账号最高，已过时。</p>
+<div class="foot">note 67c16951… / 679e36e4… · 图文</div></div>
+
+<div class="item" data-g="C"><h3>MGC 复盘 20261028 <span class="tag t-C">C</span></h3>
+<p>沿用上一版实读：TradingView 微型黄金 5 分钟图无声音标注视频（AL/IB/K5-K7/突破回踩/缺口）。作者原话"没有声音，只是把标注的信息通过视频展示出来"。6赞7藏。</p>
+<div class="foot">note 6ae2bb27… · 视频</div></div>
+
+</div>
+<p style="font-size:12px;color:var(--muted)">注：筛选按钮按证据等级；C 类 3 张卡片来自上一版实读，本轮未重复截图，但结论与新增材料一致。</p>
+
+<h2 id="s4"><span class="n">04</span>可判定的数值锚点</h2>
+<p class="lead">他的笔记绝大多数是定性描述，但有几处给了数。这些是唯一能拿来做机械判定的候选——注意全部来自 Brooks/学委，不是他的原创。</p>
+<div class="box"><table>
+<tr><th style="width:190px">锚点</th><th>原文表述</th><th style="width:230px">出处与可判定性</th></tr>
+<tr><td><b>80–20 规则</b></td><td>"80%尝试突破的行为会失败，80%尝试反转的行为都会失败"</td><td>学委3 / Brooks 原书。方向性统计断言，无样本量；可检验但需自行定义"尝试"。</td></tr>
+<tr><td><b>60% 确定性</b></td><td>"大多数交易只有60%的确定性，其他40%不如预期"</td><td>波段第29章【431-1】。与80-20同源；作为仓位/止损设计的先验可用，需实盘校验。</td></tr>
+<tr><td><b>窄上涨通道 7 判据</b></td><td>回调&lt;头皮利润2-3倍；&lt;均线长度2倍；为波段1/3-1/2；无缺口；无连续阴线；窄K线1-3根；空头难赚钱</td><td>阿布笔记43（含原书英文表）。<b>本账号最可判定的一组</b>，但缺" scalp 利润""均线长度"的精确定义。</td></tr>
+<tr><td><b>1 tick 入场</b></td><td>"最高点上方1个tick止损买单入场"</td><td>学委2。可判定，需品种 tick size。</td></tr>
+<tr><td><b>50% 回调</b></td><td>"50%回调，好的信号线，需要等待信号K线生效"</td><td>学委2。比例可判定，"好的信号K"不可判定。</td></tr>
+<tr><td><b>连续5根上涨K</b></td><td>"连续5根上涨趋势K线后，低1卖空建仓形态很可能失败"</td><td>波段第32章【472-3】。根数可判定；"上涨趋势K"需套你项目的实体/影线阈值。</td></tr>
+<tr><td><b>1 美金止损 / 100 美金练百次</b></td><td>"每次止损严格控制在1美金…就算只有100美金也可以练习上百次交易"</td><td>读图练习13。训练法，不是 A 股资金管理方案（见 s6 成本对照）。</td></tr>
+</table></div>
+
+<h2 id="s5"><span class="n">05</span>完整笔记目录（60 篇）</h2>
+<p class="lead">两批抓合并去重。v1 抓到的是早期批次（2025-02 → 2026-03），v2 新增近期批次（2025-08 → 2026-11）。每篇都有 note_id 与有效 xsec_token，可点开核验。视频标记 ▶。</p>
+
+<div class="box"><b>A. 置顶 / 总结 / 复盘 / 推荐（9 篇）</b>
+<div class="chapters">
+<span class="ch hot">▶【完结】阿布-高级趋势技术分析读书笔记（置顶）</span><span class="ch hot">▶【完结】阿布-高级波段技术分析读书笔记（置顶）</span>
+<span class="ch">▶价格行为-复盘-MGC-20261028</span><span class="ch">PA每日复盘-GC-20261021</span>
+<span class="ch hot">PA博主推荐-z说交易</span><span class="ch">价格行为学-读图练习13-ES 8.11</span>
+<span class="ch">价格行为学-读图练习13-GC 10.2</span><span class="ch">价格行为学-读图练习12-GC 9.24</span>
+<span class="ch">价格行为学-读图练习11-GC 9.18</span>
+</div></div>
+
+<div class="box"><b>B. 学委笔记系列（8 篇，2025-09→10）</b>
+<div class="chapters">
+<span class="ch hot">1-顺势交易：回调&数k线</span><span class="ch hot">2-信号K线&入场</span>
+<span class="ch hot">3-突破专题：假突破</span><span class="ch hot">4-突破专题：真突破</span>
+<span class="ch hot">5-突破专题：第二段陷阱</span><span class="ch hot">6-突破专题：突破回测</span>
+<span class="ch hot">7-突破专题：惊喜K线</span><span class="ch hot">8-市场周期</span>
+</div></div>
+
+<div class="box"><b>C. 阿布编号笔记（3 篇）</b>
+<div class="chapters">
+<span class="ch hot">阿布笔记-43-如何交易窄上涨通道</span><span class="ch hot">阿布笔记-41A-如何交易突破行情</span><span class="ch">阿布笔记-17-窄通道和微通道</span>
+</div></div>
+
+<div class="box"><b>D. 价格行为学·波段 逐章（v2 新增：27–32 章）</b>
+<div class="chapters">
+<span class="ch hot">第32章 被套或踏空</span><span class="ch">第31章 分批建仓和平仓</span>
+<span class="ch hot">第30章 止盈和盈利目标</span><span class="ch hot">第29章 保护性止损</span>
+<span class="ch">第27章 停损订单入场</span><span class="ch hot">第26章 交易需要两个理由</span>
+<span class="ch">第25章 交易中的数学</span><span class="ch">第24章 刮头皮波段交易</span>
+<span class="ch">第23章 三角形</span><span class="ch">第21章 区间交易案例</span>
+<span class="ch">第20章 反转形态</span><span class="ch">第19章 对决线</span>
+<span class="ch">第18章 楔形和三段回调</span><span class="ch">第17章 数K线（3）（4）</span>
+<span class="ch dim">第四篇 交易区间前言(1)(2)(3)</span>
+</div></div>
+
+<div class="box"><b>E. 价格行为学·趋势篇 逐章（v1 批次）</b>
+<div class="chapters">
+<span class="ch">第22章 趋势性交易区间（1）</span><span class="ch">第21章 急速与通道趋势（1）（2）（3）</span>
+<span class="ch">第20章 两段式行情</span><span class="ch">第19章 趋势强度的特征</span>
+<span class="ch">第18章 如何交易趋势举例</span><span class="ch">第17章 水平线：摆动点</span>
+<span class="ch">第16章 微型通道</span><span class="ch">第15章 通道（1）（2）</span>
+<span class="ch dim">第三篇 趋势 前言</span>
+</div></div>
+
+<div class="box"><b>F. 读图练习 / 量化学习（v1 批次）</b>
+<div class="chapters">
+<span class="ch">读图练习10-GC 9.16</span><span class="ch">读图练习9-GC 9.10</span><span class="ch">读图练习8-ES 6.25</span><span class="ch">读图练习7-ES 6.22</span><span class="ch">读图练习6-ES 3.30</span>
+<span class="ch dim">从零学量化 01买书/02入门/03backtrader/05E0V1E/06freqtrade/07继续学技术分析</span>
+<span class="ch">Deepseek 推荐的量化交易学习路线</span>
+</div></div>
+
+<div class="box" style="font-size:12.8px;color:var(--muted)">
+<b style="color:var(--ink2)">目录边界（诚实说明）：</b>小红书主页滚动加载，v1 触发过一次 300017 软限流、v2 的 JS 注入失败导致一次白屏。A–F 六组共 60 个可核验条目；其中 1 张卡片标题为空（无标题/合集，note 6abb7ae1…），未计入。波段第 22/28 章、趋势篇更早期章节未出现在本轮抓取里，可能不存在、可能在前述两批之外。<b>这是"至少60篇"，不是账号精确总数。</b>
+</div>
+
+<h2 id="s6"><span class="n">06</span>与项目体系对照（修正版）</h2>
+<p class="lead">对照 <span class="kbd">notes/brooks-价格行为-概念对照表.md</span> 与 <span class="kbd">.workbuddy/skills/price-action-brooks/</span>。v2 修正了 v1 对他"没有自己观点"的判断。</p>
+<div class="box"><table>
+<tr><th style="width:130px">维度</th><th>他的笔记</th><th>你的体系</th><th style="width:150px">结论</th></tr>
+<tr><td><b>原创观点</b></td><td>v1 判断"几乎没有"是错的。实际有一层稳定的心理/纪律元观点（上头、无脑加仓、看不懂不做、严格执行）+ 两条目标策略（区间突破、急速回调）</td><td>体系是判据+统计+成本的可执行结构，不收录心理叙述</td><td><b>分层看：</b>他的观点是交易者成长记录，不是可回测信号</td></tr>
+<tr><td><b>章节地图</b></td><td>趋势篇15–22、波段17–32、交易区间前言、学委8篇、阿布编号3篇——章节脉络+原书页码</td><td>按"概念→判据→回测"组织（12概念），不按书章节</td><td><b>互补。</b>他的目录能当你查原书位置的索引</td></tr>
+<tr><td><b>判据可判定性</b></td><td>有少数数值锚点（80-20、60%、回调1/3-1/2、1 tick、连续5根K），但多数表述仍是"好的信号K""强劲趋势"无阈值</td><td>实体≥0.50×range、上影≤0.20×range、刺网重叠≥0.40、区间窗长≥5根——全部可机械判定</td><td><b>你这边严格得多。</b>他的锚点可当假设，不可当判据</td></tr>
+<tr><td><b>统计与样本量</b></td><td>无。第25章"交易中的数学"未实读；他的复盘是单图主观标注；"80%"无出处样本量</td><td>已算出 4/11 与 5/18 的 95%CI 重叠 35.7pp；样本量门槛写进对照表</td><td><b>他没有这一层。</b>这是你的核心优势</td></tr>
+<tr><td><b>失败案例</b></td><td>有自我披露（"上头/无脑加仓/盈利回吐"），但不是带数据的失败案例；置顶两篇都是"【完结】"正向总结</td><td>brooks-pa-failure：78规则+35setup，BTC 15m 两年 −210%；加成本后 +60.7%→−59.1%</td><td>他的失败是叙述性的，你的是可复现的</td></tr>
+<tr><td><b>成本意识</b></td><td>"1美金止损/100美金练百次"是期货训练法； freqtrade dryrun 是模拟；无手续费/滑点核算</td><td>成本第一关切；小资金 11 元来回门槛、r≥3% 与 r≤1% 数学上无解已实证</td><td><b>别把他的训练法当 A 股方案。</b>市场与成本结构都不同</td></tr>
+<tr><td><b>术语一致性</b></td><td>AL / IB / 惊喜K / 双内包II / 高1高2 / 微型通道 / Market Cycle——与 Brooks 原书一致</td><td>偏 TQS 量化命名（spike/channel/barbwire/Always-In）</td><td>两套命名需映射，别混用</td></tr>
+<tr><td><b>目标策略重叠</b></td><td>明确要做"区间突破"与"急速回调"两个策略</td><td>你的系统一已有趋势/区间判据；"急速回调"≈ spike 后的通道回调</td><td><b>方向重叠但判据层级不同。</b>可参考选题，不可直接移植</td></tr>
+</table></div>
+
+<h2 id="s7"><span class="n">07</span>怎么取用</h2>
+<div class="box"><ul class="clean">
+<li><b>当"书章节定位器"用，不当"观点源"用。</b>想找 Brooks 原书第26章两个理由、第29章两类止损、第43节窄通道七判据，他的笔记带原书页码能直接定位。但判据和结论以你自己的对照表为准。</li>
+<li><b>把他的自我评价当"交易心理样本"，不当"业绩证明"。</b>"种田盈利→上头→无脑加仓→回归纪律"是真实的行为轨迹，但没有可核验的第三方净值、没有样本量、没有最大回撤。别把它当战绩。</li>
+<li><b>他的"两把锤子"可以当你选题的交叉验证。</b>区间突破、急速回调——如果你系统一里也在做类似方向，说明选题共识；但要用你的判据层和成本层重写，不能直接拿他的定性描述。</li>
+<li><b>量化学习路线部分直接跳过。</b>Deepseek 四阶段、backtrader/freqtrade demo 是 2025 年初水平；E0V1E 是指标策略，与项目"系统一禁用指标判定"排他条款冲突。</li>
+</ul></div>
+<div class="box fix">
+<b>边界声明：</b>项目铁律"价格行为分析只走 price-action-brooks skill，禁混 ICT/SMC/缠论/指标"。本整理是账号内容归档，<b>不是</b>价格行为分析产出，不进七字段流水线，不构成 setup 判定。若要拿他的某条锚点做交易判据，必须先按 skill 契约重写并校验。
+</div>
+
+<h2 id="s8"><span class="n">08</span>v1 → v2 勘误与来源</h2>
+<div class="box"><table>
+<tr><th style="width:200px">v1 的说法</th><th>v2 修正</th></tr>
+<tr><td>"学习记录型账号，几乎无原创交易理论"</td><td><b>错。</b>置顶两篇+读图练习13+博主推荐里有大量本人原话观点（心理/纪律/路线/方法论）。已单列第 1 节。</td></tr>
+<tr><td>"置顶视频未逐帧转写，只是标题"</td><td><b>误判。</b>小红书视频笔记的文字说明是 DOM 可读的，两篇正文全文已拿到（最关键的证据）。</td></tr>
+<tr><td>"至少 40 篇，目录不完整"</td><td>补齐到 60 篇可核验条目（含 note_id + xsec_token），分 6 组。发现 v1 漏掉了整个近期批次：学委1–8、阿布编号、波段27–32、读图练习7–13、PA推荐。</td></tr>
+<tr><td>"实读 4 篇"</td><td>实读 19 张卡片 / 20 篇笔记。本轮新增 16 篇：置顶2 + 学委8 + 阿布2 + 波段2 + 读图13 + 博主推荐；v1 的 4 篇沿用（第26章、MGC 各1卡，E0V1E+Deepseek 合并1卡，故 19 卡 20 篇）。</td></tr>
+<tr><td>"没有战绩"（隐含无实盘）</td><td><b>部分错。</b>他自述有手工交易与"种田盈利"，但随后上头亏损；仍无第三方可核验成绩。已按"自我披露"标注。</td></tr>
+</table></div>
+<div class="box">
+<p style="margin-top:0;font-size:13.3px"><b>主页：</b><a class="src" href="https://www.xiaohongshu.com/user/profile/5ebcc8d1000000000101dc6a">xiaohongshu.com/user/profile/5ebcc8d1000000000101dc6a</a>（短链 xhslink.cn/o/AvBYiAhFj7t 重定向至此）</p>
+<p style="font-size:13.3px"><b>本轮新增实读的关键笔记（精简链接，完整 token 在本机浏览器会话）：</b></p>
+<table>
+<tr><th style="width:250px">笔记</th><th>链接</th></tr>
+<tr><td>置顶·阿布高级趋势 完结</td><td><a class="src" href="https://www.xiaohongshu.com/explore/68f6f76c000000000303af34">explore/68f6f76c000000000303af34</a></td></tr>
+<tr><td>置顶·阿布高级波段 完结</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6aa8a96e000000002901592f">explore/6aa8a96e000000002901592f</a></td></tr>
+<tr><td>学委笔记-1 顺势交易：回调&数K</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6aaf590e000000000d0277d9">explore/6aaf590e000000000d0277d9</a></td></tr>
+<tr><td>学委笔记-2 信号K线&入场</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6aaf9ea6000000002b01ee4e">explore/6aaf9ea6000000002b01ee4e</a></td></tr>
+<tr><td>学委笔记-3 假突破</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6ab744ec000000001303f48e">explore/6ab744ec000000001303f48e</a></td></tr>
+<tr><td>学委笔记-4 真突破</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6ab74560000000001403a7d2">explore/6ab74560000000001403a7d2</a></td></tr>
+<tr><td>学委笔记-5 第二段陷阱</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6ab937d90000000002013b37">explore/6ab937d90000000002013b37</a></td></tr>
+<tr><td>学委笔记-6 突破回测</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6aba1b74000000001803b0e4">explore/6aba1b74000000001803b0e4</a></td></tr>
+<tr><td>学委笔记-7 惊喜K线</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6abb61da000000001b01cb77">explore/6abb61da000000001b01cb77</a></td></tr>
+<tr><td>学委笔记-8 市场周期</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6ac232440000000012036ee3">explore/6ac232440000000012036ee3</a></td></tr>
+<tr><td>阿布笔记-41A 如何交易突破行情</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6ac9a432000000000a0240bd">explore/6ac9a432000000000a0240bd</a></td></tr>
+<tr><td>阿布笔记-43 如何交易窄上涨通道</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6adef8fd000000000d03b9b7">explore/6adef8fd000000000d03b9b7</a></td></tr>
+<tr><td>波段-第29章 保护性止损</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6a9ec8670000000011031112">explore/6a9ec8670000000011031112</a></td></tr>
+<tr><td>波段-第32章 被套或踏空</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6aa669d500000000250347ea">explore/6aa669d500000000250347ea</a></td></tr>
+<tr><td>读图练习13-GC 10.2</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6ac10e1d000000001403a904">explore/6ac10e1d000000001403a904</a></td></tr>
+<tr><td>PA博主推荐-z说交易</td><td><a class="src" href="https://www.xiaohongshu.com/explore/6ad03aba000000000a02312f">explore/6ad03aba000000000a02312f</a></td></tr>
+</table>
+<p style="font-size:12px;color:var(--muted);margin-bottom:0">注：小红书 explore 链接需带 xsec_token 且有时效，上表为精简形式；完整 token 存于 <span class="kbd">/tmp/xhs_quanpy/notes_batch2.json</span> 与本轮浏览器会话，重新打开主页即可获得有效链接。</p>
+</div>
+
+<footer>整理于 2026-11-18（v2 修正版） · notes/Quanpy价格行为-小红书笔记整理.html · 内容归属原作者，本文仅作个人学习整理；不构成投资建议。</footer>
+</div>
+<script>
+const btns=[...document.querySelectorAll('.ctrl button')];
+btns.forEach(b=>b.addEventListener('click',()=>{
+  const f=b.dataset.f;
+  btns.forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('#cards .item').forEach(c=>{
+    c.style.display=(f==='all'||c.dataset.g===f)?'':'none';
+  });
+}));
+const links=[...document.querySelectorAll('nav a')];
+const obs=new IntersectionObserver(es=>{
+  es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.style.background='');
+    const a=links.find(x=>x.getAttribute('href')==='#'+e.target.id);
+    if(a)a.style.background='var(--soft)';}});
+},{rootMargin:'-15% 0px -80% 0px'});
+document.querySelectorAll('h2[id]').forEach(h=>obs.observe(h));
+</script>
+</body>
+</html>
