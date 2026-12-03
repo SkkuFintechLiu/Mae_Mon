@@ -15,6 +15,8 @@ Python 3.10+，标准库实现，无需安装下载仓库脚本。已接入ETF�
 - **A 股小资金趋势策略**：使用 2005—2014 年训练期筛选标的，在 2015—2025 年进行样本外回测，比较佣金、风险约束及暂停机制等设置。在 1 万元、三槽位、每笔风险 3% 且最低佣金 5 元的配置下，策略年化 −0.11%，同期等权买入持有基准为 6.31%；该方案不建议实盘。样本存在幸存者偏差，未模拟滑点，一字板只是交易限制的近似，不能将结果视作可交易收益。
 - **WorldQuant BRAIN 因子实验**：截至 2026-12-03 的合并台账汇总约 196 次平台试验，ACTIVE 列表至少有 6 个不同 Alpha ID。列表中一个兄弟版本复用了所列 ID，不将其重复计为独立 ID；这是一份台账统计，并非独立有效性或真实收益的证明。后续单发实验未计入此基线。
 
+**研究笔记整理**：开源策略学习、独立判断与方法拓展见[策略学习笔记](docs/github_references.md)。
+
 ## 私有仓库快照与本机配置
 
 私有仓库仅保存筛选后的代码、测试与文档，不含行情、研究数据库、原始授权、完整配置或历史回执；不是完整可恢复备份。新克隆可运行 `python3 -B -m marketlab.init_local_storage` 创建仅供本机使用的路径配置；已有配置时拒绝覆盖。该命令不创建持久库、不恢复历史、不授予数据或回测权限，依赖原账本的入口仍会安全拒绝运行。新克隆的配置由 `.gitignore` 忽略；已经被 Git 跟踪的配置不受忽略规则保护，提交前仍需核对。合成测试可运行 `python3 -B -m pytest -q tests/test_init_local_storage.py tests/test_github_strategy_learning.py tests/test_synthetic_sma_research.py tests/test_synthetic_temporal_research.py tests/test_synthetic_zscore_research.py`。
