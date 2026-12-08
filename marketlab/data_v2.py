@@ -124,7 +124,7 @@ def build_crosscheck() -> dict:
 
 def build_anomalies() -> dict:
     """Attribute each rejected OHLC row to the archive file it came from."""
-    root = Path("/Users/liuhongchuan/Desktop/L1-11/Fintech-Paper/原始数据补充归档_20261014/shared_data/global_benchmark")
+    root = Path.home() / ("Desktop/L1-11/Fintech-Paper/原始数据补充归档_20261014/shared_data/global_benchmark")
     entries, totals = [], {"files": 0, "bad_rows": 0}
     for series in ("USDCNY中行", "WTI原油"):
         path = root / f"{series}.csv"

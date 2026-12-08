@@ -19,7 +19,7 @@ from .storage import connect_database, database_path
 
 DEFAULT_V2_STATE = ROOT / "runs/autonomous_research_v2_validation_20261024"
 DEFAULT_GRANT_V2 = ROOT / "config/research_authorization.autonomous_v2.json"
-DEFAULT_DATA = Path("/Users/liuhongchuan/WorkBuddy/Action Price/pa_replay_project/data/ashare")
+DEFAULT_DATA = Path.home() / ("WorkBuddy/Action Price/pa_replay_project/data/ashare")
 
 
 def _encoded(value) -> bytes:

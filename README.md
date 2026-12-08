@@ -25,10 +25,12 @@ docs/        研究设计、数据审计与研究笔记
 
 ```bash
 python3 -B -m marketlab.init_local_storage      # 初始化本机存储路径
-python3 -m pytest -q                            # 运行测试
+python3 -B -m pytest -q $(cat tests/public_tests.txt)   # 运行可在新克隆上执行的测试（600 项）
 python3 -m marketlab.cli --help                 # 查看命令
 python3 -B -m marketlab.autonomous_supervisor status
 ```
+
+其余测试依赖本机研究数据库与授权行情数据，这些数据不随仓库发布。
 
 ## 研究方法要点
 

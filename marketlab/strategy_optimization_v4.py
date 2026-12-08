@@ -22,7 +22,7 @@ from .research_orchestrator import Store
 from .research_permissions import DEFAULT_CONSENT, PermissionManager, ROOT
 from .storage import StorageError, StorageManager, database_path
 
-DEFAULT_DATA = Path("/Users/liuhongchuan/WorkBuddy/Action Price/pa_replay_project/data/ashare")
+DEFAULT_DATA = Path.home() / ("WorkBuddy/Action Price/pa_replay_project/data/ashare")
 DEFAULT_STATE = StorageManager().state
 DEFAULT_GRANT = ROOT / "config/research_authorization.strategy_optimization_v4.json"
 V3_MEMORY = ROOT / "runs/autonomous_research_v3_validation_20261025/memory.sqlite3"

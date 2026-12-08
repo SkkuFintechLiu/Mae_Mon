@@ -1,6 +1,6 @@
 # 阶段 A：BaoStock 两只 ETF 本地日线审计
 
-范围仅 `sh.510300`（沪深300ETF）和 `sh.510500`（中证500ETF），只读外部项目 `/Users/liuhongchuan/WorkBuddy/Action Price/pa_replay_project`，未修改其数据或代码。CSV 路径为 `data/ashare/daily/{raw,qfq,hfq}/{510300,510500}.csv`（此相对路径以外部项目为根）；六份文件均实际存在。`data/ashare/universe.json` 声明截止 2025-12-31、日频，BaoStock `adjustflag=1/2/3` 分别为 hfq/qfq/raw；`scripts/fetch_ashare.py` 的 `ADJ_FLAG` 及查询调用也一致。每份 CSV 均具有 `date,open,high,low,close,preclose,volume,amount,turn,tradestatus,pctChg` 等列。三种复权**不是同一数值序列**，不应把其中一种当作另外一种；交易日期序列各标的内部一致。
+范围仅 `sh.510300`（沪深300ETF）和 `sh.510500`（中证500ETF），只读外部项目 `<external-data-project>`，未修改其数据或代码。CSV 路径为 `data/ashare/daily/{raw,qfq,hfq}/{510300,510500}.csv`（此相对路径以外部项目为根）；六份文件均实际存在。`data/ashare/universe.json` 声明截止 2025-12-31、日频，BaoStock `adjustflag=1/2/3` 分别为 hfq/qfq/raw；`scripts/fetch_ashare.py` 的 `ADJ_FLAG` 及查询调用也一致。每份 CSV 均具有 `date,open,high,low,close,preclose,volume,amount,turn,tradestatus,pctChg` 等列。三种复权**不是同一数值序列**，不应把其中一种当作另外一种；交易日期序列各标的内部一致。
 
 ## 可用性及完整性
 
@@ -39,7 +39,7 @@
 下面的命令只读外部 CSV，直接调用**现有** `src/data/validation.py:validate_bars`，额外输出日期/价量检查及指定窗口的候选断点；下方命令已在所列虚拟环境**原样执行，退出码 0**，六份 `validate_bars` 均为 `ok=True`，十二个候选日期/窗口输出与上表一致。`scripts/validate_data.py` 的 `main()` 会写入外部 `data/ashare/validation_report.csv` 且遍历其它股票，因此**没有直接执行**，也没有改动外部数据。既有报告只作交叉佐证。
 
 ```bash
-ROOT='/Users/liuhongchuan/WorkBuddy/Action Price/pa_replay_project'
+ROOT='<external-data-project>'
 PYTHONDONTWRITEBYTECODE=1 "$ROOT/.venv/bin/python" - "$ROOT" <<'PY'
 import importlib.util, sys
 from pathlib import Path

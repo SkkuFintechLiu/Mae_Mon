@@ -388,7 +388,7 @@ python live.py status          # 持仓 / 净值 / 与回测同期对比
 | `strategy-framework/platform_selfcheck.py` | 13 项可打印验收：治理 6 / 数据 2 / 引擎 1 / 表述 3 / 交付 1 |
 
 ```bash
-PY=/Users/liuhongchuan/.workbuddy/binaries/python/envs/default/bin/python
+PY=<local-path>
 $PY -B market-data/pitfall_coverage.py                  # 九条核查 + 四缺口
 $PY -B strategy-framework/platform_selfcheck.py        # 13/13 PASS
 $PY -B strategy-framework/platform_selfcheck.py --json # 机器可读，不落盘

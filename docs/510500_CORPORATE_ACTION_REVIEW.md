@@ -10,7 +10,7 @@ BaoStock `raw` 2024-05-16 收盘 **5.513**，减去每份现金分红 **0.087** 
 
 ## 本地三类原始 CSV 邻近日行（未修改外部项目）
 
-下表取自外部项目 `/Users/liuhongchuan/WorkBuddy/Action Price/pa_replay_project/data/ashare/daily/{raw,qfq,hfq}/510500.csv`；`volume`/`amount` 在三类序列一致，`amount` 单位为原 CSV 字段单位，OHLC 和 `preclose` 保留 CSV 数值精度。
+下表取自外部项目 `<external-data-project>/data/ashare/daily/{raw,qfq,hfq}/510500.csv`；`volume`/`amount` 在三类序列一致，`amount` 单位为原 CSV 字段单位，OHLC 和 `preclose` 保留 CSV 数值精度。
 
 | 复权 | 日期 | open | high | low | close | preclose | volume | amount | pctChg | tradestatus |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -33,7 +33,7 @@ BaoStock `raw` 2024-05-16 收盘 **5.513**，减去每份现金分红 **0.087** 
 官方 PDF 通过 HTTPS 直接读取字节并对第 2 页抽取正文（HTTP 200），**未保存或修改 PDF/CSV**；上交所网页通过 HTTP 200 读取。下列命令仅只读三份本地 CSV 并核算现金除息前收，已执行同类邻近日检查：
 
 ```bash
-ROOT='/Users/liuhongchuan/WorkBuddy/Action Price/pa_replay_project'
+ROOT='<external-data-project>'
 PYTHONDONTWRITEBYTECODE=1 "$ROOT/.venv/bin/python" - "$ROOT" <<'PY'
 from pathlib import Path
 import pandas as pd, sys

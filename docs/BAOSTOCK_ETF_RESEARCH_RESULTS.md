@@ -58,8 +58,8 @@
 从本仓库根目录执行，以下两条命令已依次成功退出 0（**现有产物目录不可覆盖；复现时将 `--output` 改成新的空路径**）：
 
 ```bash
-python3 -m marketlab.local_etf_research --data-root '/Users/liuhongchuan/WorkBuddy/Action Price/pa_replay_project/data/ashare' --output runs/baostock_etf_research_20261024_baseline --baseline-only
-python3 -m marketlab.local_etf_research --data-root '/Users/liuhongchuan/WorkBuddy/Action Price/pa_replay_project/data/ashare' --output runs/baostock_etf_research_20261024_grid
+python3 -m marketlab.local_etf_research --data-root '<external-data-project>/data/ashare' --output runs/baostock_etf_research_20261024_baseline --baseline-only
+python3 -m marketlab.local_etf_research --data-root '<external-data-project>/data/ashare' --output runs/baostock_etf_research_20261024_grid
 python3 -m unittest discover -s tests
 ```
 

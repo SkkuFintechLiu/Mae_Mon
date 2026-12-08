@@ -18,7 +18,7 @@
 ```bash
 python3 -m marketlab.autonomous_research run \
   --state runs/autonomous_research_v1_verified_20261024 \
-  --data-root '/Users/liuhongchuan/WorkBuddy/Action Price/pa_replay_project/data/ashare'
+  --data-root '<external-data-project>/data/ashare'
 ```
 
 状态：官方复核从本地审计文档入 Research Memory；最高优先级的 `510500_test_quality_release` 首先返回 `adjustment_method_unresolved_test_remains_frozen` 并被独立阻断；系统继续执行下面两项**真正读取冻结原始 ETF CSV/历史研究结果的**任务。第一项完成后，程序检查两标的各 >200 个交易日及 ≥3 次观察、向后 10 日平均收盘回报均负且正收益占比均小于 50%；**只有检查通过时**把成本敏感性写入 `recommendations`，Research Director 才自主创建第二项，数据库依赖字段保存第一个任务 ID。检查未通过时不会自动运行成本任务。没有用户逐步发送“继续”。输入完整原始 CSV 仍会为 SHA-256 完整性校验读取全部字节，历史 `result.json` 也包含已揭盲测试指标；**本轮新指标只从 2023 行/验证子树计算**，不能声称程序从未读取 2024—2025 字节。

@@ -15,7 +15,7 @@ Command:
 ```sh
 python3 -m marketlab.autonomous_research_v2 run \
   --state runs/autonomous_research_v2_validation_20261024 \
-  --data-root '/Users/liuhongchuan/WorkBuddy/Action Price/pa_replay_project/data/ashare' \
+  --data-root '<external-data-project>/data/ashare' \
   --max-ticks 1
 ```
 
